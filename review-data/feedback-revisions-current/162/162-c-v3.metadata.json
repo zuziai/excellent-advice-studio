@@ -1,0 +1,51 @@
+{
+  "titleFa": "قطعهٔ گمشده",
+  "summaryFa": "جای خالی پازل به بالش شباهت دارد؛ پاسخِ نیاز نامعلوم، خواب است.",
+  "storyFa": "در همان اتاق با میز و تخت و پنجرهٔ ثابت، آدمک صورتی خسته و کلافه کنار پازلِ ناقص ایستاده است. در قاب پایین، همان آدمک در تخت خوابیده و قطعهٔ بالش در همان پازل قرار گرفته است.",
+  "meaningFa": "خواب می‌تواند همان نیاز گمشده‌ای باشد که اسمش را پیدا نمی‌کنیم.",
+  "id": "162-c-v3",
+  "sentenceId": 162,
+  "version": 3,
+  "parentIdeaId": "162-c-v2",
+  "revisionRequestId": "3f42b6fc-a937-488c-bf52-ba36809868aa",
+  "batchRequestId": null,
+  "fullGenerationPromptEnglish": "Create one finished square Persian advice-book watercolor illustration with TWO equal stacked scenes separated by a clean airy white gutter. The visual story is that when everything feels wrong, sleep may be the one missing piece. Both scenes show precisely the SAME warmly painted bedroom, furniture geometry and blue checked bedding, at the same night-time hour, from the same frontal viewing angle. Full furniture and feet sit inside soft irregular watercolor edges and white outer margins. Layered translucent watercolor washes must be visible inside bodies, faces, wood and walls; moderate natural pigment overlap and paper texture, not marker, colored pencil, flat vector fills, plastic highlights or uniform noise. Hand-painted outlines are darker local colors, never black body contours.\nUPPER SCENE: At LEFT a medium-proportioned PINK adult stands tiredly, one hand at chin, other arm hanging down. Perfectly CIRCULAR head, no neck, nose, ears or hair. Small dark oval eyes with tiny internal glints and fine upper lashes, NO white sclera. Sleep-deprived half-lowered eyelids, dark under-eye circles, worried brows and a downturned mouth. The torso and pelvis have almost PARALLEL VERTICAL outside contours from below the shoulders to the leg split, with no waist narrowing, hip flare, buttock bump, breast, musculature or gendered curves. Medium arms and legs, neither chubby nor stick-thin. Exactly two arms. Every fully visible hand has three fingers plus one thumb; natural chin contact can hide digits. Both full feet rest on the floor to the LEFT of the table, never merging with its legs. A single warm cream thought bubble says exactly «چی کمه؟» in naturally connected Persian RTL.\nAt CENTER-LEFT stands an intact rectangular low wooden table, with a large small-piece jigsaw puzzle depicting this very same wooden bed and blue checked quilt. The puzzle has ONE empty pillow-piece gap centered at the pillow position, exposing BROWN wooden board, clearly unfilled. At RIGHT stands the actual full wooden bed, cream pillow at its head and a blue checked blanket. The loose pillow-picture jigsaw piece lies conspicuously and completely ON the blue blanket, not on the table. The bedside drawer cabinet and warm lamp are between the puzzle table and actual bed. A large window with a crescent moon and dark blue night sky is behind the standing figure at left; two small taped botanical/landscape pictures occupy center wall; a small shelf and trailing plant are at upper right. No added furniture, people or lettering.\nEXACT CUT SHAPE shared by ALL THREE puzzle locations: a horizontal rectangle with ONE rounded outward tab centered on its LEFT edge and ONE rounded outward tab centered on its RIGHT edge; the TOP and BOTTOM edges are FLAT STRAIGHT lines. Exactly TWO lateral tabs, NO top/bottom nub, notch or extra protrusion. The upper empty gap, the loose piece on the bed and the lower completed piece have this identical contour, orientation and relative proportions, with only natural perspective/scale changes. The loose and fitted pieces both carry a cream pillow drawing, while the empty gap visibly exposes brown wood. Surrounding puzzle seams stop at the correct contour.\nLOWER SCENE: Keep the same window, pictures, table, bedside lamp/cabinet, shelf and bed aligned directly beneath their upper-scene positions. The pink adult is now sleeping peacefully in the actual bed at RIGHT, head on the cream pillow, eyes softly closed with the same fine lashes; two small hands rest naturally on top of the blue checked quilt. The body is covered. On the table at CENTER-LEFT the pillow piece is now properly inserted into the puzzle, completing the same bed picture. There is NO remaining loose piece on the blanket and NO standing duplicate character. The completed pillow piece has the exact flat-top/flat-bottom, two-side-tab cut described above. Keep the table top whole, clean rectangular outer edges and coherent legs; the jigsaw's cut lines never break or cut through the wooden furniture. Keep the scene uncluttered, gentle, meaningful and readable without an external caption. Only specified Persian text; no English, watermark, extra labels or speech.",
+  "fullGenerationPromptEnglishPath": "review-data/feedback-revisions-current/162/162-c-v3.full-prompt.txt",
+  "fullGenerationPromptEnglishHash": "60c89c7c6e4502e4bee1dd07153a3603d5a1009d74e2adb379b826186b9363a4",
+  "actualExecutedPromptPath": "review-data/feedback-revisions-current/162/162-c-v3.executed-edit.en.txt",
+  "references": [
+    "book-review/dist/art/162-c-v2.png"
+  ],
+  "revisionSummaryFa": "انحنای کمر و لگن حذف شد؛ جای خالی، قطعهٔ روی تخت و قطعهٔ جاافتاده هر سه دو زبانهٔ کناری و لبهٔ بالا و پایین صاف دارند؛ اتاق و چهرهٔ خسته حفظ شد.",
+  "outputPath": "book-review/dist/art/162-c-v3.png",
+  "imageHash": "e26434c8c8267a5c3988d2e6dc469bde0a9f20252ca2d6d33399fd57e2e845d9",
+  "sha256": "e26434c8c8267a5c3988d2e6dc469bde0a9f20252ca2d6d33399fd57e2e845d9",
+  "width": 1254,
+  "height": 1254,
+  "tool": "Built-in image_gen",
+  "sourceOutputFileName": "exec-deaa9185-1fc3-4ed1-85ce-0fab57f100cc.png",
+  "styleReferenceFiles": [
+    {
+      "path": "book-review/dist/art/162-c-v2.png",
+      "sha256": "2da0bc35713bc92fe5bcdac4d38f4cb8dd3e7f5814833b1434e6f297a0bba358"
+    }
+  ],
+  "qa": {
+    "id": "162-c-v3",
+    "imageHash": "e26434c8c8267a5c3988d2e6dc469bde0a9f20252ca2d6d33399fd57e2e845d9",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-12-25T08:49:59.207057+00:00",
+    "observationsFa": "در بازبینی مستقیم تصویر، دو پهلوی بدن بالایی صاف و فاقد فرورفتگی کمر یا برجستگی لگن است. هر سه شکل پازل دو زبانهٔ چپ و راست و بالا و پایین صاف دارند؛ جای خالی قهوه‌ای و رویهٔ میز سالم است. چهرهٔ خسته، حباب فارسی و هم‌ترازی اتاق حفظ شده‌اند.",
+    "ownerApprovalRequired": true
+  },
+  "rootVisualReview": {
+    "id": "162-c-v3",
+    "imageHash": "e26434c8c8267a5c3988d2e6dc469bde0a9f20252ca2d6d33399fd57e2e845d9",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-12-25T08:49:59.207057+00:00",
+    "observationsFa": "در بازبینی مستقیم تصویر، دو پهلوی بدن بالایی صاف و فاقد فرورفتگی کمر یا برجستگی لگن است. هر سه شکل پازل دو زبانهٔ چپ و راست و بالا و پایین صاف دارند؛ جای خالی قهوه‌ای و رویهٔ میز سالم است. چهرهٔ خسته، حباب فارسی و هم‌ترازی اتاق حفظ شده‌اند.",
+    "ownerApprovalRequired": true
+  }
+}

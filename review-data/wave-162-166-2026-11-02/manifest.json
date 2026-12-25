@@ -1,0 +1,125 @@
+{
+  "planned": 20,
+  "items": [
+    {
+      "id": "162-a-20261102-v1",
+      "sentenceId": 162,
+      "titleFa": "جوابِ نیمه‌شب",
+      "promptPath": "review-data/wave-162-166-2026-11-02/162/162-a-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "162-b-20261102-v1",
+      "sentenceId": 162,
+      "titleFa": "چیزی که در قفسه نبود",
+      "promptPath": "review-data/wave-162-166-2026-11-02/162/162-b-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "162-c-20261102-v1",
+      "sentenceId": 162,
+      "titleFa": "قطعهٔ گمشده",
+      "promptPath": "review-data/wave-162-166-2026-11-02/162/162-c-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "162-d-20261102-v1",
+      "sentenceId": 162,
+      "titleFa": "جواب روی تخت است",
+      "promptPath": "review-data/wave-162-166-2026-11-02/162/162-d-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "163-a-20261102-v1",
+      "sentenceId": 163,
+      "titleFa": "نورافکنِ خیالی",
+      "promptPath": "review-data/wave-162-166-2026-11-02/163/163-a-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "163-b-20261102-v1",
+      "sentenceId": 163,
+      "titleFa": "یک قطره قهوه، هزار فکر",
+      "promptPath": "review-data/wave-162-166-2026-11-02/163/163-b-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "163-c-20261102-v1",
+      "sentenceId": 163,
+      "titleFa": "نیمکتِ بی‌تماشاچی",
+      "promptPath": "review-data/wave-162-166-2026-11-02/163/163-c-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "163-d-20261102-v1",
+      "sentenceId": 163,
+      "titleFa": "بعد از آن حرف",
+      "promptPath": "review-data/wave-162-166-2026-11-02/163/163-d-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "164-a-20261102-v1",
+      "sentenceId": 164,
+      "titleFa": "همین مهربانی کوچک",
+      "promptPath": "review-data/wave-162-166-2026-11-02/164/164-a-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "164-b-20261102-v1",
+      "sentenceId": 164,
+      "titleFa": "صفحه‌ای که روز را عوض کرد",
+      "promptPath": "review-data/wave-162-166-2026-11-02/164/164-b-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "164-c-20261102-v1",
+      "sentenceId": 164,
+      "titleFa": "یک خوبی در هر برگه",
+      "promptPath": "review-data/wave-162-166-2026-11-02/164/164-c-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "164-d-20261102-v1",
+      "sentenceId": 164,
+      "titleFa": "یک خط در پایان روز",
+      "promptPath": "review-data/wave-162-166-2026-11-02/164/164-d-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "165-a-20261102-v1",
+      "sentenceId": 165,
+      "titleFa": "صف از کجا شروع می‌شود؟",
+      "promptPath": "review-data/wave-162-166-2026-11-02/165/165-a-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "165-b-20261102-v1",
+      "sentenceId": 165,
+      "titleFa": "شیشهٔ نگاه خودم",
+      "promptPath": "review-data/wave-162-166-2026-11-02/165/165-b-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "165-c-20261102-v1",
+      "sentenceId": 165,
+      "titleFa": "بارِ تیغ‌دارِ خودم",
+      "promptPath": "review-data/wave-162-166-2026-11-02/165/165-c-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "165-d-20261102-v1",
+      "sentenceId": 165,
+      "titleFa": "یک نفر یا همه؟",
+      "promptPath": "review-data/wave-162-166-2026-11-02/165/165-d-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "166-a-20261102-v1",
+      "sentenceId": 166,
+      "titleFa": "یک سلام، بعد یک فکر تازه",
+      "promptPath": "review-data/wave-162-166-2026-11-02/166/166-a-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "166-b-20261102-v1",
+      "sentenceId": 166,
+      "titleFa": "اول یک قدم",
+      "promptPath": "review-data/wave-162-166-2026-11-02/166/166-b-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "166-c-20261102-v1",
+      "sentenceId": 166,
+      "titleFa": "از یک کتاب شروع کن",
+      "promptPath": "review-data/wave-162-166-2026-11-02/166/166-c-20261102-v1.full-prompt.txt"
+    },
+    {
+      "id": "166-d-20261102-v1",
+      "sentenceId": 166,
+      "titleFa": "با همان نتِ اول",
+      "promptPath": "review-data/wave-162-166-2026-11-02/166/166-d-20261102-v1.full-prompt.txt"
+    }
+  ]
+}

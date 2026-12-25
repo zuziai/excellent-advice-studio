@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "id": "162-c-v3",
+      "imageHash": "e26434c8c8267a5c3988d2e6dc469bde0a9f20252ca2d6d33399fd57e2e845d9",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T08:49:59.207057+00:00",
+      "observationsFa": "در بازبینی مستقیم تصویر، دو پهلوی بدن بالایی صاف و فاقد فرورفتگی کمر یا برجستگی لگن است. هر سه شکل پازل دو زبانهٔ چپ و راست و بالا و پایین صاف دارند؛ جای خالی قهوه‌ای و رویهٔ میز سالم است. چهرهٔ خسته، حباب فارسی و هم‌ترازی اتاق حفظ شده‌اند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "168-a-v2",
+      "imageHash": "d68fec0bce0b7494a41f08701bc1579f78514c0cbb9264a1a50a865b14ead38a",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T08:49:59.248623+00:00",
+      "observationsFa": "تفاوت توقف کنار خطِ صاف و پیشروی از خطِ کج با ردپا و آدمک سبز دوردست دیده می‌شود؛ خط‌کش، تراز و پاها کامل‌اند. بدن‌ها فاقد اندام زنانه، دورخط‌ها هم‌رنگِ تیره‌تر و رنگ‌آمیزی لایه‌لایه است.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "168-b-v2",
+      "imageHash": "cc7c72c396f1ede62500b10cf49299d92433796ffbd79e398d6e0bc4f10701a9",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T08:49:59.298572+00:00",
+      "observationsFa": "سه مرحلهٔ دستمال، ادامهٔ نوشتن و کتاب با نقش گلِ یکسان خواناست. پس از اصلاح کادر، هر دو پا در قاب پایین کامل دیده می‌شوند؛ تنهٔ بنفش صاف و خنثی و مژه روی همان چشم تیرهٔ ساده است؛ متن کتاب و حباب فارسی خواناست.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "168-c-v2",
+      "imageHash": "ad2f6e4678f448eb97a4f52ee826b3c3fd17e565cbfe0fdda9820824cc245a28",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T08:49:59.358509+00:00",
+      "observationsFa": "گلولهٔ کوچک بالای تپه و آدم‌برفیِ کامل پایین تپه با ردِ غلتیدن و قدم‌ها به هم وصل‌اند. دست باز سه انگشت و یک شست دارد؛ آدمک نارنجی صاف و خنثی است و همهٔ اجزای لازم داخل حاشیه‌اند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "168-d-v2",
+      "imageHash": "c4cf1fb68265e417e7dd7d49016aef42b7a8cade1e41d2219ca1f1fb1c3b3d6b",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T08:49:59.407211+00:00",
+      "observationsFa": "بادبادک قرمز و نخِ متصل از حیاط کوچک به فضای باز ادامه دارند؛ در قاب دوم حرکت آدمک و بادبادکِ در حال پرواز روشن است. پاها، بادبادک و نخ کامل‌اند؛ دست باز چهار رقم دارد و اندام بی‌برجستگی جنسیتی است.",
+      "ownerApprovalRequired": true
+    }
+  ]
+}

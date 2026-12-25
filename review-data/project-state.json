@@ -1,6 +1,6 @@
 {
   "phase": "calibration-review",
-  "activeWave": "wave-163-168-resume-v1",
+  "activeWave": "wave-163-168-resume-v1-edits-11",
   "nextContinuation": 151,
   "feedbackFile": "review-data/feedback.json",
   "styleContract": "review-data/style-contract.md",
@@ -2280,6 +2280,62 @@
         "characters": 7310
       },
       "downloadUrl": "/download/160-b-20261102-v3.png",
+      "messageFa": "تصویر اصلی در پوشهٔ Images و پرامپت کامل انگلیسی در ستون D اکسل ذخیره شدند."
+    },
+    {
+      "sentenceId": 163,
+      "ideaId": "163-b-20261102-v1",
+      "prompt": "Use case: illustration-story. One finished SQUARE watercolor narrative illustration for an adult Persian advice book, understood quickly by a twelve-year-old. Study the attached ORIGINAL BOOK REFERENCES, not our previous generated candidates. Image1 (30) is the PRIMARY PAINT TECHNIQUE reference; Image2 (131) is the adult character/eye reference. Copy their actual hand-painted language: medium broad translucent colored washes within the heads, torsos AND limbs, uneven natural pigment overlap, a few soft pools at edges, visible luminous paper through paint. Controlled handmade outlines in a DARKER SHADE OF EACH LOCAL COLOR, not thick black ink. Light areas stay pale local color with only restrained organic paper highlights, no sloppy white scratches. Moderately saturated, warm harmonious colors. Soft painted background shapes, no crisp detailed gravel/leaves, glossy gradients, plastic, digital 3D, marker, colored pencil, uniform crystalline/mosaic grain or texture filter. Neither washed-out muddy beige nor neon. Match reference30's subtle layered shading and clean silhouettes; match131's simple dark oval eyes and tiny internal white glints, NEVER white sclera or giant anime eyes. Very faint diffuse cheek warmth, not stamped colored circles.\nAll figures are symbolic ADULTS with true CIRCULAR heads (equal height/width, no oval chin), no nose, ears, hair or neck; a small darker local-color crescent separates head from shoulders. Medium adult proportions, neither chubby/chibi nor stick-thin. Smooth neutral torsos/pelvis and medium arms; no musculature, bust, pinched waist, prominent hips or buttocks. A female figure may have just TWO fine upper-outer lashes on the SAME dark oval eyes, never changed eye structure. No clothing or shoes or gender accessories unless story explicitly requires an apron, none requested here. Full bodies/feet and all necessary objects inside generous clean white margins. Every fully visible open hand has exactly THREE fingers plus ONE thumb; natural grips may occlude digits. Coherent furniture/body overlap and correct gaze/contact. Keep same character color, head diameter and body scale across panels. Minimal inhabited setting with only story-serving details. Prefer softly irregular rectangular watercolor edges fading into white like references30/70, not a heavy ink border. If multiple panels: airy white gutters, top-to-bottom order for stacked panels, RIGHT-to-LEFT order for side-by-side. All in-art writing must be the specified short PERSIAN ONLY, naturally connected RTL. No English, numerals, watermark, labels or unrequested captions. Do not copy reference scenes, words, apron, moustache or extra characters. Depict the following particular story clearly, with gentle human wit, not merely a decorative illustration of the quotation.\n\nAdvice being illustrated (do NOT print this English): Ignore what others may be thinking of you because they aren’t thinking of you.\n\nPARTICULAR STORY:\nONE square café scene. PINK adult with delicate lashes sits beside a small table, looks embarrassed at a TINY coffee spill wholly on saucer (no injured hand), thought «الان همه درباره‌م چی فکر می‌کنن؟» Three other colored adults around café: lavender engrossed in own open notebook with a small thought of unfinished stack of papers; green looking at own phone with thought of bread/grocery basket; blue watching own small potted plant on window with thought of watering can. Three short picture-only thought bubbles show their concerns. Nobody looks at pink or coffee. Pink's imagined importance contrasted with tiny trivial spill and ordinary others, kind warm atmosphere, no laughter at pink. Medium uncluttered composition, no English labels on cups/books/phone.\nKeep the visual cause/effect and the exact specified Persian clear; use only a few story-serving props. Make it look painted by the SAME illustrator as references30 and131, not a rendered imitation with a grain overlay.\nANATOMY PRIORITY FROM OWNER: Absolutely NO visible buttock/bottom bulge, hip flare, breast shape, narrow waist or S-shaped feminine silhouette. Every adult, including figures with eyelashes, has the SAME straight-sided medium-width neutral torso and pelvis. Carry the side contour smoothly straight from ribs through hips to legs, no separate rear bump even when bending or sitting. Eyelashes alone indicate female identity; never gendered anatomy. This overrides any anatomical ambiguity in a reference.\n\nCRITICAL SILHOUETTE CONTROL: All figures have straight neutral torso/pelvis, no bottom/buttock bulge, hip flare, waist indent or breast. Prefer STANDING FRONT or mild FRONT three-quarter view. If sitting is essential, use FRONT view with pelvis naturally hidden by a table, and legs visible below; NEVER a side/rear seated view outlining buttocks. No kneeling or squatting. Same body for figures with or without fine eyelashes. True circular heads, small dark oval eyes/internal glints, NO white sclera. Moderate adult limbs. Exactly 3 fingers and 1 thumb on fully visible hands.\n\nPOSE OVERRIDE: the main worried pink/violet adult STANDS UPRIGHT almost FRONT ON beside the table/bench, holding own chin/sketchbook. Do not sit the main figure; torso and pelvis are straight-sided. Keep all other story content.\n",
+      "promptPath": "review-data/wave-163-168-resume/163/163-b-20261102-v1.full-prompt.txt",
+      "promptSource": "review-data/wave-163-168-resume/163/163-b-20261102-v1.metadata.json",
+      "promptSha256": "eeb62c01d9d15991cb442d1dcfd94ed83d161ce5cd1524db319a45c9d09ccc6c",
+      "sourcePromptSha256": "eeb62c01d9d15991cb442d1dcfd94ed83d161ce5cd1524db319a45c9d09ccc6c",
+      "promptCellSha256": "195876b47ff838ad3537c516fcc5a8a20a097d84ea5edc9f77ac4b8944a5c559",
+      "imageHash": "81c24810a15956d76c78b11237c85410e4c9ca805d0345826b7afed3775c1dd6",
+      "source": "book-review/dist/art/163-b-20261102-v1.png",
+      "savedPath": "Images/163.png",
+      "approvedAt": "2026-12-25T07:47:08.757Z",
+      "feedback": {
+        "sentenceId": 163,
+        "ideaNotes": {},
+        "note": "",
+        "history": [],
+        "status": "approved",
+        "chosenIdeaId": "163-b-20261102-v1",
+        "waveId": "wave-163-168-resume-v1",
+        "candidateIds": [
+          "163-a-20261102-v1",
+          "163-b-20261102-v1",
+          "163-c-20261102-v1",
+          "163-d-20261102-v1"
+        ],
+        "revisionRequest": null,
+        "revisionProgress": null,
+        "batchRequest": null,
+        "requestedVariants": null,
+        "updatedAt": "2026-12-25T07:47:08.757Z",
+        "decisionIntent": {
+          "id": "30d65102-c63f-4c90-973f-4140f704b25f",
+          "status": "approved",
+          "chosenIdeaId": "163-b-20261102-v1",
+          "submittedAt": "2026-12-25T07:47:08.757Z"
+        }
+      },
+      "status": "finalized",
+      "finalizedAt": "2026-12-25T07:48:19.037987+00:00",
+      "copiedAt": "2026-12-25T07:48:19.037987+00:00",
+      "backupPath": null,
+      "excel": {
+        "sentenceId": 163,
+        "ideaId": "163-b-20261102-v1",
+        "row": 164,
+        "column": "D",
+        "workbookPath": "Excellent-Advice-460-FA.xlsx",
+        "promptSha256": "195876b47ff838ad3537c516fcc5a8a20a097d84ea5edc9f77ac4b8944a5c559",
+        "sourcePromptSha256": "eeb62c01d9d15991cb442d1dcfd94ed83d161ce5cd1524db319a45c9d09ccc6c",
+        "characters": 5255
+      },
+      "downloadUrl": "/download/163-b-20261102-v1.png",
       "messageFa": "تصویر اصلی در پوشهٔ Images و پرامپت کامل انگلیسی در ستون D اکسل ذخیره شدند."
     }
   ],

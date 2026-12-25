@@ -1,0 +1,22 @@
+{
+  "edit162RequestId": "3f42b6fc-a937-488c-bf52-ba36809868aa",
+  "replacement168RequestId": "9e694d3b-25ba-45b3-af3e-e47801a417a9",
+  "newIdeas": [
+    {
+      "id": "168-a-v2",
+      "promptPath": "review-data/feedback-revisions-current/168/168-a-v2.full-prompt.txt"
+    },
+    {
+      "id": "168-b-v2",
+      "promptPath": "review-data/feedback-revisions-current/168/168-b-v2.full-prompt.txt"
+    },
+    {
+      "id": "168-c-v2",
+      "promptPath": "review-data/feedback-revisions-current/168/168-c-v2.full-prompt.txt"
+    },
+    {
+      "id": "168-d-v2",
+      "promptPath": "review-data/feedback-revisions-current/168/168-d-v2.full-prompt.txt"
+    }
+  ]
+}

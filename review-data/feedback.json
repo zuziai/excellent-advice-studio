@@ -1,9 +1,9 @@
 {
   "format": "excellent-advice-feedback",
   "version": 1,
-  "waveId": "wave-163-168-resume-v1",
+  "waveId": "wave-163-168-resume-v1-edits-11",
   "styleVersion": "style-2026-10-19-user-refinements",
-  "exportedAt": "2026-12-25T07:02:49.529931+00:00",
+  "exportedAt": "2026-12-25T08:51:38.670Z",
   "records": [
     {
       "sentenceId": 151,
@@ -934,7 +934,7 @@
     },
     {
       "sentenceId": 154,
-      "waveId": "wave-163-168-resume-v1",
+      "waveId": "wave-163-168-resume-v1-edits-11",
       "candidateIds": [
         "154-a-20261019-v1",
         "154-b-20261019-v1",
@@ -1077,7 +1077,7 @@
       ],
       "status": "approved",
       "chosenIdeaId": "155-b-20261019-v2",
-      "waveId": "wave-163-168-resume-v1",
+      "waveId": "wave-163-168-resume-v1-edits-11",
       "candidateIds": [
         "155-a-20261019-v1",
         "155-b-20261019-v2",
@@ -1153,7 +1153,7 @@
       ],
       "status": "approved",
       "chosenIdeaId": "156-d-20261019-v2",
-      "waveId": "wave-163-168-resume-v1",
+      "waveId": "wave-163-168-resume-v1-edits-11",
       "candidateIds": [
         "156-a-20261019-v1",
         "156-b-20261019-v1",
@@ -1354,7 +1354,7 @@
       ],
       "status": "approved",
       "chosenIdeaId": "157-d-20261019-v2",
-      "waveId": "wave-163-168-resume-v1",
+      "waveId": "wave-163-168-resume-v1-edits-11",
       "candidateIds": [
         "157-a-20261019-v1",
         "157-b-20261019-v2",
@@ -1488,7 +1488,7 @@
       ],
       "status": "approved",
       "chosenIdeaId": "158-c-20261021-v2",
-      "waveId": "wave-163-168-resume-v1",
+      "waveId": "wave-163-168-resume-v1-edits-11",
       "candidateIds": [
         "158-a-20261019-v1",
         "158-b-20261019-v1",
@@ -1691,7 +1691,7 @@
       ],
       "status": "approved",
       "chosenIdeaId": "159-a-20261102-v3",
-      "waveId": "wave-163-168-resume-v1",
+      "waveId": "wave-163-168-resume-v1-edits-11",
       "candidateIds": [
         "159-a-20261102-v3",
         "159-b-20261019-v1",
@@ -1860,7 +1860,7 @@
       ],
       "status": "approved",
       "chosenIdeaId": "160-b-20261102-v3",
-      "waveId": "wave-163-168-resume-v1",
+      "waveId": "wave-163-168-resume-v1-edits-11",
       "candidateIds": [
         "160-a-20261019-v1",
         "160-b-20261102-v3",
@@ -2047,7 +2047,7 @@
       ],
       "status": "approved",
       "chosenIdeaId": "161-a-20261021-v3",
-      "waveId": "wave-163-168-resume-v1",
+      "waveId": "wave-163-168-resume-v1-edits-11",
       "candidateIds": [
         "161-a-20261021-v3",
         "161-b-20261019-v1",
@@ -2096,7 +2096,8 @@
     {
       "sentenceId": 162,
       "ideaNotes": {
-        "162-c-20261102-v1": "باید در تصویر بالا و پایین جایگاه هیچ چیز تغییر نکند و رختخواب به چپ و راست حرکت نکند یا میزی که پازل روی آن است به چنجره نزدیک یا دور نشود. ضمنا گوشه میز برای دیده شدن پای آدمک برش خورده انگار!!! . چهره آدمک هم باید با چشم هایی که زیرش گود افتاده و کلافست باشه"
+        "162-c-20261102-v1": "باید در تصویر بالا و پایین جایگاه هیچ چیز تغییر نکند و رختخواب به چپ و راست حرکت نکند یا میزی که پازل روی آن است به چنجره نزدیک یا دور نشود. ضمنا گوشه میز برای دیده شدن پای آدمک برش خورده انگار!!! . چهره آدمک هم باید با چشم هایی که زیرش گود افتاده و کلافست باشه",
+        "162-c-v2": "اولا قرار ما لبن بود که اندام ها کرو نداشته باشند و حالت زنانه پیدا نکنند. ثانیا شکل پازلی که روی تخت هست باید با جای خالی تکه پازل همخوانی داشته باشد. در قسمت بالایی تصویر یک زائده بیشتر داره و شکلش هم با پازلی که روش نقش بالشه یکی نیست"
       },
       "note": "",
       "history": [
@@ -2137,22 +2138,76 @@
             "chosenIdeaId": "162-c-20261102-v1",
             "submittedAt": "2026-12-24T22:04:55.723Z"
           }
+        },
+        {
+          "sentenceId": 162,
+          "ideaNotes": {
+            "162-c-20261102-v1": "باید در تصویر بالا و پایین جایگاه هیچ چیز تغییر نکند و رختخواب به چپ و راست حرکت نکند یا میزی که پازل روی آن است به چنجره نزدیک یا دور نشود. ضمنا گوشه میز برای دیده شدن پای آدمک برش خورده انگار!!! . چهره آدمک هم باید با چشم هایی که زیرش گود افتاده و کلافست باشه",
+            "162-c-v2": "اولا قرار ما لبن بود که اندام ها کرو نداشته باشند و حالت زنانه پیدا نکنند. ثانیا شکل پازلی که روی تخت هست باید با جای خالی تکه پازل همخوانی داشته باشد. در قسمت بالایی تصویر یک زائده بیشتر داره و شکلش هم با پازلی که روش نقش بالشه یکی نیست"
+          },
+          "note": "",
+          "status": "revise",
+          "chosenIdeaId": "162-c-v2",
+          "waveId": "wave-163-168-resume-v1",
+          "candidateIds": [
+            "162-a-20261102-v1",
+            "162-b-20261102-v1",
+            "162-c-v2",
+            "162-d-20261102-v1"
+          ],
+          "revisionRequest": {
+            "requestId": "3f42b6fc-a937-488c-bf52-ba36809868aa",
+            "baseIdeaId": "162-c-v2",
+            "baseVersion": 2,
+            "comment": "اولا قرار ما لبن بود که اندام ها کرو نداشته باشند و حالت زنانه پیدا نکنند. ثانیا شکل پازلی که روی تخت هست باید با جای خالی تکه پازل همخوانی داشته باشد. در قسمت بالایی تصویر یک زائده بیشتر داره و شکلش هم با پازلی که روش نقش بالشه یکی نیست",
+            "submittedAt": "2026-12-25T07:45:45.099Z"
+          },
+          "revisionProgress": {
+            "requestId": "3f42b6fc-a937-488c-bf52-ba36809868aa",
+            "status": "queued",
+            "updatedAt": "2026-12-25T07:45:45.099Z"
+          },
+          "batchRequest": null,
+          "requestedVariants": null,
+          "updatedAt": "2026-12-25T07:45:45.099Z",
+          "latestRevisionResults": [
+            {
+              "ideaId": "162-c-v2",
+              "parentIdeaId": "162-c-20261102-v1",
+              "revisionRequestId": "9152437e-a283-4751-8efa-2136a7f81410",
+              "version": 2,
+              "publishedAt": "2026-12-24T22:20:02.797468+00:00"
+            }
+          ],
+          "latestRevisionResult": {
+            "ideaId": "162-c-v2",
+            "parentIdeaId": "162-c-20261102-v1",
+            "revisionRequestId": "9152437e-a283-4751-8efa-2136a7f81410",
+            "version": 2,
+            "publishedAt": "2026-12-24T22:20:02.797468+00:00"
+          },
+          "decisionIntent": {
+            "id": "fa65b03a-d2d3-4bfa-977d-6e16f3d14c7f",
+            "status": "revise",
+            "chosenIdeaId": "162-c-v2",
+            "submittedAt": "2026-12-25T07:45:45.099Z"
+          }
         }
       ],
       "status": "pending",
       "chosenIdeaId": null,
-      "waveId": "wave-163-168-resume-v1",
+      "waveId": "wave-163-168-resume-v1-edits-11",
       "candidateIds": [
         "162-a-20261102-v1",
         "162-b-20261102-v1",
-        "162-c-v2",
+        "162-c-v3",
         "162-d-20261102-v1"
       ],
       "revisionRequest": null,
       "revisionProgress": null,
       "batchRequest": null,
       "requestedVariants": null,
-      "updatedAt": "2026-12-24T22:20:02.797468+00:00",
+      "updatedAt": "2026-12-25T08:50:58.325901+00:00",
       "latestRevisionResults": [
         {
           "ideaId": "162-c-v2",
@@ -2160,14 +2215,21 @@
           "revisionRequestId": "9152437e-a283-4751-8efa-2136a7f81410",
           "version": 2,
           "publishedAt": "2026-12-24T22:20:02.797468+00:00"
+        },
+        {
+          "ideaId": "162-c-v3",
+          "parentIdeaId": "162-c-v2",
+          "revisionRequestId": "3f42b6fc-a937-488c-bf52-ba36809868aa",
+          "version": 3,
+          "publishedAt": "2026-12-25T08:50:58.325901+00:00"
         }
       ],
       "latestRevisionResult": {
-        "ideaId": "162-c-v2",
-        "parentIdeaId": "162-c-20261102-v1",
-        "revisionRequestId": "9152437e-a283-4751-8efa-2136a7f81410",
-        "version": 2,
-        "publishedAt": "2026-12-24T22:20:02.797468+00:00"
+        "ideaId": "162-c-v3",
+        "parentIdeaId": "162-c-v2",
+        "revisionRequestId": "3f42b6fc-a937-488c-bf52-ba36809868aa",
+        "version": 3,
+        "publishedAt": "2026-12-25T08:50:58.325901+00:00"
       }
     },
     {
@@ -2175,9 +2237,9 @@
       "ideaNotes": {},
       "note": "",
       "history": [],
-      "status": "pending",
-      "chosenIdeaId": null,
-      "waveId": "wave-163-168-resume-v1",
+      "status": "approved",
+      "chosenIdeaId": "163-b-20261102-v1",
+      "waveId": "wave-163-168-resume-v1-edits-11",
       "candidateIds": [
         "163-a-20261102-v1",
         "163-b-20261102-v1",
@@ -2188,7 +2250,13 @@
       "revisionProgress": null,
       "batchRequest": null,
       "requestedVariants": null,
-      "updatedAt": "2026-12-24T22:16:31.102548+00:00"
+      "updatedAt": "2026-12-25T07:47:08.757Z",
+      "decisionIntent": {
+        "id": "30d65102-c63f-4c90-973f-4140f704b25f",
+        "status": "approved",
+        "chosenIdeaId": "163-b-20261102-v1",
+        "submittedAt": "2026-12-25T07:47:08.757Z"
+      }
     },
     {
       "sentenceId": 164,
@@ -2197,7 +2265,7 @@
       "history": [],
       "status": "pending",
       "chosenIdeaId": null,
-      "waveId": "wave-163-168-resume-v1",
+      "waveId": "wave-163-168-resume-v1-edits-11",
       "candidateIds": [
         "164-a-20261102-v1",
         "164-b-20261102-v1",
@@ -2217,7 +2285,7 @@
       "history": [],
       "status": "pending",
       "chosenIdeaId": null,
-      "waveId": "wave-163-168-resume-v1",
+      "waveId": "wave-163-168-resume-v1-edits-11",
       "candidateIds": [
         "165-a-20261102-v1",
         "165-b-20261102-v1",
@@ -2237,7 +2305,7 @@
       "history": [],
       "status": "pending",
       "chosenIdeaId": null,
-      "waveId": "wave-163-168-resume-v1",
+      "waveId": "wave-163-168-resume-v1-edits-11",
       "candidateIds": [
         "166-a-20261102-v1",
         "166-b-20261102-v1",
@@ -2257,7 +2325,7 @@
       "history": [],
       "status": "pending",
       "chosenIdeaId": null,
-      "waveId": "wave-163-168-resume-v1",
+      "waveId": "wave-163-168-resume-v1-edits-11",
       "candidateIds": [
         "167-a-20261102-v1",
         "167-b-20261102-v1",
@@ -2274,21 +2342,95 @@
       "sentenceId": 168,
       "ideaNotes": {},
       "note": "",
-      "history": [],
+      "history": [
+        {
+          "sentenceId": 168,
+          "ideaNotes": {},
+          "note": "",
+          "status": "rejected",
+          "chosenIdeaId": null,
+          "waveId": "wave-163-168-resume-v1",
+          "candidateIds": [
+            "168-a-20261102-v1",
+            "168-b-20261102-v1",
+            "168-c-20261102-v1",
+            "168-d-20261102-v1"
+          ],
+          "revisionRequest": null,
+          "revisionProgress": null,
+          "batchRequest": {
+            "requestId": "9e694d3b-25ba-45b3-af3e-e47801a417a9",
+            "sentenceId": 168,
+            "status": "rejected",
+            "baseCandidateIds": [
+              "168-a-20261102-v1",
+              "168-b-20261102-v1",
+              "168-c-20261102-v1",
+              "168-d-20261102-v1"
+            ],
+            "comment": "",
+            "ideaNotes": {},
+            "customIdea": "",
+            "requestedVariants": 4,
+            "styleVersion": "style-2026-10-19-user-refinements",
+            "submittedAt": "2026-12-25T07:48:12.743Z"
+          },
+          "requestedVariants": null,
+          "updatedAt": "2026-12-25T07:48:12.743Z",
+          "decisionIntent": {
+            "id": "ca149b8a-c77b-49cd-9d55-7e623d87315c",
+            "status": "rejected",
+            "chosenIdeaId": null,
+            "submittedAt": "2026-12-25T07:48:12.743Z"
+          }
+        },
+        {
+          "status": "rejected",
+          "chosenIdeaId": null,
+          "revisionRequest": null,
+          "revisionProgress": null,
+          "batchRequest": {
+            "requestId": "9e694d3b-25ba-45b3-af3e-e47801a417a9",
+            "sentenceId": 168,
+            "status": "rejected",
+            "baseCandidateIds": [
+              "168-a-20261102-v1",
+              "168-b-20261102-v1",
+              "168-c-20261102-v1",
+              "168-d-20261102-v1"
+            ],
+            "comment": "",
+            "ideaNotes": {},
+            "customIdea": "",
+            "requestedVariants": 4,
+            "styleVersion": "style-2026-10-19-user-refinements",
+            "submittedAt": "2026-12-25T07:48:12.743Z"
+          },
+          "ideaNotes": {},
+          "note": "",
+          "customIdea": "",
+          "requestedVariants": null,
+          "updatedAt": "2026-12-25T07:48:12.743Z"
+        }
+      ],
       "status": "pending",
       "chosenIdeaId": null,
-      "waveId": "wave-163-168-resume-v1",
+      "waveId": "wave-163-168-resume-v1-edits-11",
       "candidateIds": [
-        "168-a-20261102-v1",
-        "168-b-20261102-v1",
-        "168-c-20261102-v1",
-        "168-d-20261102-v1"
+        "168-a-v2",
+        "168-b-v2",
+        "168-c-v2",
+        "168-d-v2"
       ],
       "revisionRequest": null,
       "revisionProgress": null,
       "batchRequest": null,
       "requestedVariants": null,
-      "updatedAt": "2026-12-25T07:02:49.529931+00:00"
+      "updatedAt": "2026-12-25T08:51:03.479Z",
+      "reviewMigration": {
+        "automatic": true,
+        "appliedAt": "2026-12-25T08:51:03.479Z"
+      }
     }
   ],
   "sentences": [
@@ -2694,13 +2836,13 @@
           "batchRequestId": null
         },
         {
-          "id": "162-c-v2",
+          "id": "162-c-v3",
           "title": "قطعهٔ گمشده",
           "titleFa": "قطعهٔ گمشده",
-          "image": "art/162-c-v2.png",
-          "version": 2,
-          "parentIdeaId": "162-c-20261102-v1",
-          "revisionRequestId": "9152437e-a283-4751-8efa-2136a7f81410",
+          "image": "art/162-c-v3.png",
+          "version": 3,
+          "parentIdeaId": "162-c-v2",
+          "revisionRequestId": "3f42b6fc-a937-488c-bf52-ba36809868aa",
           "batchRequestId": null
         },
         {
@@ -2956,44 +3098,44 @@
       "persian": "نگران این نباش که از کجا و چطور شروع می‌کنی. تا وقتی حرکت کنی، موفقیتت خیلی دورتر از نقطه‌ی شروع از راه می‌رسه.",
       "ideas": [
         {
-          "id": "168-a-20261102-v1",
-          "title": "شروع کوچک، راه بلند",
-          "titleFa": "شروع کوچک، راه بلند",
-          "image": "art/168-a-20261102-v1.png",
-          "version": 1,
-          "parentIdeaId": null,
+          "id": "168-a-v2",
+          "title": "خطِ شروعِ بی‌نقص",
+          "titleFa": "خطِ شروعِ بی‌نقص",
+          "image": "art/168-a-v2.png",
+          "version": 2,
+          "parentIdeaId": "168-a-20261102-v1",
           "revisionRequestId": null,
-          "batchRequestId": null
+          "batchRequestId": "9e694d3b-25ba-45b3-af3e-e47801a417a9"
         },
         {
-          "id": "168-b-20261102-v1",
-          "title": "از کاسهٔ کج تا کارگاه",
-          "titleFa": "از کاسهٔ کج تا کارگاه",
-          "image": "art/168-b-20261102-v1.png",
-          "version": 1,
-          "parentIdeaId": null,
+          "id": "168-b-v2",
+          "title": "داستانی که روی دستمال شروع شد",
+          "titleFa": "داستانی که روی دستمال شروع شد",
+          "image": "art/168-b-v2.png",
+          "version": 2,
+          "parentIdeaId": "168-b-20261102-v1",
           "revisionRequestId": null,
-          "batchRequestId": null
+          "batchRequestId": "9e694d3b-25ba-45b3-af3e-e47801a417a9"
         },
         {
-          "id": "168-c-20261102-v1",
-          "title": "قایق از همین ساحل راه می‌افتد",
-          "titleFa": "قایق از همین ساحل راه می‌افتد",
-          "image": "art/168-c-20261102-v1.png",
-          "version": 1,
-          "parentIdeaId": null,
+          "id": "168-c-v2",
+          "title": "گلولهٔ کوچک، آدم‌برفیِ بزرگ",
+          "titleFa": "گلولهٔ کوچک، آدم‌برفیِ بزرگ",
+          "image": "art/168-c-v2.png",
+          "version": 2,
+          "parentIdeaId": "168-c-20261102-v1",
           "revisionRequestId": null,
-          "batchRequestId": null
+          "batchRequestId": "9e694d3b-25ba-45b3-af3e-e47801a417a9"
         },
         {
-          "id": "168-d-20261102-v1",
-          "title": "از گلدان تا باغچه",
-          "titleFa": "از گلدان تا باغچه",
-          "image": "art/168-d-20261102-v1.png",
-          "version": 1,
-          "parentIdeaId": null,
+          "id": "168-d-v2",
+          "title": "بادبادک منتظرِ جای کامل نماند",
+          "titleFa": "بادبادک منتظرِ جای کامل نماند",
+          "image": "art/168-d-v2.png",
+          "version": 2,
+          "parentIdeaId": "168-d-20261102-v1",
           "revisionRequestId": null,
-          "batchRequestId": null
+          "batchRequestId": "9e694d3b-25ba-45b3-af3e-e47801a417a9"
         }
       ]
     }

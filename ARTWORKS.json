@@ -1,5 +1,5 @@
 {
-  "activeWaveId": "wave-163-168-resume-v1",
+  "activeWaveId": "wave-163-168-resume-v1-edits-11",
   "publishedCurrentAndAncestors": [
     {
       "id": "151-k-v1",
@@ -344,6 +344,12 @@
       "version": 2
     },
     {
+      "id": "162-c-v3",
+      "image": "art/162-c-v3.png",
+      "imageHash": "e26434c8c8267a5c3988d2e6dc469bde0a9f20252ca2d6d33399fd57e2e845d9",
+      "version": 3
+    },
+    {
       "id": "162-d-20261102-v1",
       "image": "art/162-d-20261102-v1.png",
       "imageHash": "c0239b0cb9296ea951c11cc2fb62ab829d3a5b9e3418ae8e839d2c2078dd869d",
@@ -476,10 +482,22 @@
       "version": 1
     },
     {
+      "id": "168-a-v2",
+      "image": "art/168-a-v2.png",
+      "imageHash": "d68fec0bce0b7494a41f08701bc1579f78514c0cbb9264a1a50a865b14ead38a",
+      "version": 2
+    },
+    {
       "id": "168-b-20261102-v1",
       "image": "art/168-b-20261102-v1.png",
       "imageHash": "50c2a7262e1bec08be2e74258e26875b86e76e3496dbb2549cd11fd271c3f120",
       "version": 1
+    },
+    {
+      "id": "168-b-v2",
+      "image": "art/168-b-v2.png",
+      "imageHash": "cc7c72c396f1ede62500b10cf49299d92433796ffbd79e398d6e0bc4f10701a9",
+      "version": 2
     },
     {
       "id": "168-c-20261102-v1",
@@ -488,10 +506,22 @@
       "version": 1
     },
     {
+      "id": "168-c-v2",
+      "image": "art/168-c-v2.png",
+      "imageHash": "ad2f6e4678f448eb97a4f52ee826b3c3fd17e565cbfe0fdda9820824cc245a28",
+      "version": 2
+    },
+    {
       "id": "168-d-20261102-v1",
       "image": "art/168-d-20261102-v1.png",
       "imageHash": "7bb481f2c5870ec09fcf5a9c11739db41fe8821bc92708f14003db33c3c118e2",
       "version": 1
+    },
+    {
+      "id": "168-d-v2",
+      "image": "art/168-d-v2.png",
+      "imageHash": "c4cf1fb68265e417e7dd7d49016aef42b7a8cade1e41d2219ca1f1fb1c3b3d6b",
+      "version": 2
     }
   ],
   "originalStyleReferences": [
@@ -570,6 +600,12 @@
       "ideaId": "161-a-20261021-v3",
       "path": "Images/161.png",
       "imageHash": "9fea6bdd95c68ed11dcafec1249f1846c5d46be1bda39c0669770426876c00a2"
+    },
+    {
+      "sentenceId": 163,
+      "ideaId": "163-b-20261102-v1",
+      "path": "Images/163.png",
+      "imageHash": "81c24810a15956d76c78b11237c85410e4c9ca805d0345826b7afed3775c1dd6"
     }
   ]
 }

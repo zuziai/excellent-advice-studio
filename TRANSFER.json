@@ -1,9 +1,9 @@
 {
   "prepared": true,
   "destination": ".",
-  "files": 661,
+  "files": 689,
   "bytes": 72578881,
-  "waveId": "wave-163-168-resume-v1",
+  "waveId": "wave-163-168-resume-v1-edits-11",
   "sentences": 460,
   "activeArtworks": 60,
   "approvedImages": [
@@ -17,7 +17,8 @@
     158,
     159,
     160,
-    161
+    161,
+    163
   ],
   "excluded": [
     "full original reference-image archive",
@@ -35,7 +36,7 @@
     "backendFixtureTestsPassed": 8,
     "sentencesPreserved": 460,
     "activeOriginalImagesVerified": 60,
-    "approvedImagesAndPromptsVerified": 11,
+    "approvedImagesAndPromptsVerified": 12,
     "localHttpEndpointsVerified": 26,
     "excelPromptColumn": "D",
     "persianColumn": "C",
@@ -47,7 +48,7 @@
     "workbookUnchanged": true,
     "dependencyJunctionExcluded": true
   },
-  "filesBeforeChecksum": 660,
+  "filesBeforeChecksum": 688,
   "intendedGitHubRepository": "https://github.com/zuziai/excellent-advice-studio",
   "activeSentenceIds": [
     163,
@@ -58,9 +59,9 @@
     168
   ],
   "activeApprovalStatus": "See feedback.json for explicit current decisions",
-  "metadataFiles": 130,
+  "metadataFiles": 135,
   "includedPreviousGalleryArtworks": 12,
-  "refreshedAtUtc": "2026-12-25T07:04:08.141204+00:00",
+  "refreshedAtUtc": "2026-12-25T08:51:54.856355+00:00",
   "gallerySentenceIds": [
     154,
     155,
@@ -78,7 +79,7 @@
     167,
     168
   ],
-  "includedCurrentAndAncestorImages": 82,
+  "includedCurrentAndAncestorImages": 87,
   "testedRuntime": {
     "python": "3.12.14",
     "node": "24.19.0",
