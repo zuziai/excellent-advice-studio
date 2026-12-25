@@ -1,0 +1,60 @@
+{
+  "id": "163-a-20261102-v1",
+  "sentenceId": 163,
+  "version": 1,
+  "titleFa": "نورافکنِ خیالی",
+  "summaryFa": "آدمک خیال می‌کند زیر نگاه همه است؛ دیگران درگیر فکرهای خودشان‌اند.",
+  "storyFa": "در قاب اول زرد در خیال خود زیر نورافکنِ نگاه دیگران است. قاب دوم همان کافه را واقعی نشان می‌دهد: هر فرد به مسئلهٔ خودش فکر می‌کند.",
+  "meaningFa": "بخش بزرگی از قضاوتی که تصور می‌کنیم، ساختهٔ ذهن خود ماست؛ دیگران اغلب درگیر زندگی خودشان‌اند.",
+  "fullGenerationPromptEnglish": "Use case: illustration-story. One finished SQUARE watercolor narrative illustration for an adult Persian advice book, understood quickly by a twelve-year-old. Study the attached ORIGINAL BOOK REFERENCES, not our previous generated candidates. Image1 (30) is the PRIMARY PAINT TECHNIQUE reference; Image2 (131) is the adult character/eye reference. Copy their actual hand-painted language: medium broad translucent colored washes within the heads, torsos AND limbs, uneven natural pigment overlap, a few soft pools at edges, visible luminous paper through paint. Controlled handmade outlines in a DARKER SHADE OF EACH LOCAL COLOR, not thick black ink. Light areas stay pale local color with only restrained organic paper highlights, no sloppy white scratches. Moderately saturated, warm harmonious colors. Soft painted background shapes, no crisp detailed gravel/leaves, glossy gradients, plastic, digital 3D, marker, colored pencil, uniform crystalline/mosaic grain or texture filter. Neither washed-out muddy beige nor neon. Match reference30's subtle layered shading and clean silhouettes; match131's simple dark oval eyes and tiny internal white glints, NEVER white sclera or giant anime eyes. Very faint diffuse cheek warmth, not stamped colored circles.\nAll figures are symbolic ADULTS with true CIRCULAR heads (equal height/width, no oval chin), no nose, ears, hair or neck; a small darker local-color crescent separates head from shoulders. Medium adult proportions, neither chubby/chibi nor stick-thin. Smooth neutral torsos/pelvis and medium arms; no musculature, bust, pinched waist, prominent hips or buttocks. A female figure may have just TWO fine upper-outer lashes on the SAME dark oval eyes, never changed eye structure. No clothing or shoes or gender accessories unless story explicitly requires an apron, none requested here. Full bodies/feet and all necessary objects inside generous clean white margins. Every fully visible open hand has exactly THREE fingers plus ONE thumb; natural grips may occlude digits. Coherent furniture/body overlap and correct gaze/contact. Keep same character color, head diameter and body scale across panels. Minimal inhabited setting with only story-serving details. Prefer softly irregular rectangular watercolor edges fading into white like references30/70, not a heavy ink border. If multiple panels: airy white gutters, top-to-bottom order for stacked panels, RIGHT-to-LEFT order for side-by-side. All in-art writing must be the specified short PERSIAN ONLY, naturally connected RTL. No English, numerals, watermark, labels or unrequested captions. Do not copy reference scenes, words, apron, moustache or extra characters. Depict the following particular story clearly, with gentle human wit, not merely a decorative illustration of the quotation.\n\nAdvice being illustrated (do NOT print this English): Ignore what others may be thinking of you because they aren’t thinking of you.\n\nPARTICULAR STORY:\nTWO stacked panels with identical café staging. TOP: anxious YELLOW adult entering café, small imagined pale spotlight pool around own feet, thinks «حتماً همه دارن منو می‌پان...» Three other adult figures blue, pink with fine lashes, green sit normally around separate small tables, not staring; imagined thin eye-direction doodles can appear ONLY inside yellow's thought cloud, no literal aggressive spectators. BOTTOM real clear view of SAME café: no spotlight, yellow realizes nobody watches. Blue looks into own thought bubble containing a grocery BAG and bread; pink at a notebook thinks of a small potted plant needing water; green looks at clock with thought of a BUS. Picture-only thought bubbles, no words in them. Each gaze is at own task/bubble, not yellow. Yellow relaxes shoulders. Full feet, coherent seats/table occlusion. Gentle spotlight-illusion humor, no cruel exclusion.\nKeep the visual cause/effect and the exact specified Persian clear; use only a few story-serving props. Make it look painted by the SAME illustrator as references30 and131, not a rendered imitation with a grain overlay.\nANATOMY PRIORITY FROM OWNER: Absolutely NO visible buttock/bottom bulge, hip flare, breast shape, narrow waist or S-shaped feminine silhouette. Every adult, including figures with eyelashes, has the SAME straight-sided medium-width neutral torso and pelvis. Carry the side contour smoothly straight from ribs through hips to legs, no separate rear bump even when bending or sitting. Eyelashes alone indicate female identity; never gendered anatomy. This overrides any anatomical ambiguity in a reference.\n",
+  "fullGenerationPromptEnglishPath": "review-data/wave-163-168-resume/163/163-a-20261102-v1.full-prompt.txt",
+  "fullGenerationPromptEnglishHash": "eb27cde69e43441491372041a65974118ba582615a503bcec57ab42cd15ba4db",
+  "references": [
+    "references/30.jpg",
+    "references/131.jpg"
+  ],
+  "preflight": {
+    "coreMeaningChecked": true,
+    "selfContainedVisualStory": true,
+    "unrequestedMedicalPromise": false,
+    "readabilityTarget": "12-year-old; short Persian support only"
+  },
+  "outputPath": "book-review/dist/art/163-a-20261102-v1.png",
+  "imageHash": "0ce0dba9e51374fde41224bbbc9f611e4d1032cb826bcf0db8d3a87ad6c6efb3",
+  "sha256": "0ce0dba9e51374fde41224bbbc9f611e4d1032cb826bcf0db8d3a87ad6c6efb3",
+  "width": 1254,
+  "height": 1254,
+  "actualExecutedPromptPath": "review-data/wave-162-166-2026-11-02/163/163-a-20261102-v1.full-prompt.txt",
+  "tool": "Built-in image_gen",
+  "sourceOutputFileName": "exec-4df65af3-b136-4a19-89de-a2a4a29b3b21.png",
+  "styleReferenceFiles": [
+    {
+      "path": "review-data/wave-162-166-2026-11-02/references/30.jpg",
+      "sha256": "a9339e9c4db1bd2447bc9fb564d76d21a2f0b531c7947ac61064bdbbc048c288",
+      "originalPath": "Images/30.jpg"
+    },
+    {
+      "path": "review-data/wave-162-166-2026-11-02/references/131.jpg",
+      "sha256": "2d41fc7f2bd28e24725fd78830ff251e98a4e92cc1b2de422f0edc8bccca3393",
+      "originalPath": "Images/131.jpg"
+    }
+  ],
+  "qa": {
+    "id": "163-a-20261102-v1",
+    "imageHash": "0ce0dba9e51374fde41224bbbc9f611e4d1032cb826bcf0db8d3a87ad6c6efb3",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-11-03T03:20:27.860141+00:00",
+    "observationsFa": "خیالِ توجه دیگران در بالا و فکرهای شخصی واقعی در پایین روشن‌اند؛ دیگران به زرد نگاه نمی‌کنند. آبرنگ، بدن خنثی، نوشته و حباب‌ها دیده شدند.",
+    "ownerApprovalRequired": true
+  },
+  "rootVisualReview": {
+    "id": "163-a-20261102-v1",
+    "imageHash": "0ce0dba9e51374fde41224bbbc9f611e4d1032cb826bcf0db8d3a87ad6c6efb3",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-11-03T03:20:27.860141+00:00",
+    "observationsFa": "خیالِ توجه دیگران در بالا و فکرهای شخصی واقعی در پایین روشن‌اند؛ دیگران به زرد نگاه نمی‌کنند. آبرنگ، بدن خنثی، نوشته و حباب‌ها دیده شدند.",
+    "ownerApprovalRequired": true
+  }
+}

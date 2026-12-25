@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "id": "162-a-20261102-v1",
+      "imageHash": "1c10ba8de860b14ba280a856056d7e52fc71631e3dd38f42ca486126019a5c4a",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-11-02T14:16:19.141494+00:00",
+      "observationsFa": "دو قاب دیده شد؛ سرگردانی کنار غذا و تلفن با خواب آرام پاسخ می‌گیرد. آبرنگ درون بدن و زمینه واضح است؛ پوشیدگی طبیعی تخت و میز وجود دارد. متن فارسی درست است.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "162-b-20261102-v1",
+      "imageHash": "9edf317cc65bc1747e9db3a98a88a681f847b6914803f309c832d29c2c3ee624",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-11-02T14:16:19.368173+00:00",
+      "observationsFa": "بالش و خمیازه و گفت‌وگو مفهوم را روشن می‌کنند. بدن‌های کامل، چشم‌های بدون سفیدی و لایه‌های آبرنگ دیده شدند؛ دست گرفتن بالش طبیعی پوشیده است.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "162-c-20261102-v1",
+      "imageHash": "4b6d3f78fcbb57a00b8e75413cac3057c0671d452b8abf036021bef70da51258",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-11-03T03:20:27.428624+00:00",
+      "observationsFa": "نسخهٔ اصلاح‌شده دیده شد؛ بدن صورتی ایستاده و صاف، فقط دو دست، پازلِ بالش و خوابِ قاب بعد خوانا هستند. برآمدگی عقبِ ژست قبلی حذف شده است.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "162-d-20261102-v1",
+      "imageHash": "c0239b0cb9296ea951c11cc2fb62ab829d3a5b9e3418ae8e839d2c2078dd869d",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-11-03T03:20:27.614520+00:00",
+      "observationsFa": "هر دو بدن ایستاده و خنثی‌اند؛ ژست زانو‌زده و برجستگی پشت حذف شده است. اشاره به بالش و دیالوگ مفهوم نیاز به خواب را می‌رساند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "163-a-20261102-v1",
+      "imageHash": "0ce0dba9e51374fde41224bbbc9f611e4d1032cb826bcf0db8d3a87ad6c6efb3",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-11-03T03:20:27.860141+00:00",
+      "observationsFa": "خیالِ توجه دیگران در بالا و فکرهای شخصی واقعی در پایین روشن‌اند؛ دیگران به زرد نگاه نمی‌کنند. آبرنگ، بدن خنثی، نوشته و حباب‌ها دیده شدند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "162-c-v2",
+      "imageHash": "2da0bc35713bc92fe5bcdac4d38f4cb8dd3e7f5814833b1434e6f297a0bba358",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-24T22:19:40.325735+00:00",
+      "observationsFa": "تصویر کامل دیده شد. میزِ مستطیلی و چهارچوب تخت و پنجره و پاتختی در دو قاب هم‌راستا هستند و جابه‌جایی بزرگ قبلی رفع شده؛ گوشهٔ میز سالم و پای آدمک بیرون حجم میز است. چهرهٔ بالا پلک افتاده، تیرگی زیر چشم و دهان کلافه دارد؛ پایین خواب است. پازل بالا جای قطعهٔ بالش خالی و پایین کامل است. تفاوت ریز لبه‌های نقاشی ادعای تطابق پیکسلی ندارد. بدن خنثی و متن فارسی حفظ شده‌اند."
+    }
+  ]
+}

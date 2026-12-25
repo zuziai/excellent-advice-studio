@@ -1,0 +1,60 @@
+{
+  "id": "162-a-20261102-v1",
+  "sentenceId": 162,
+  "version": 1,
+  "titleFa": "جوابِ نیمه‌شب",
+  "summaryFa": "آدمک خسته میان خوراکی و تلفن سرگردان است؛ تخت، نیاز واقعی را روشن می‌کند.",
+  "storyFa": "دو قاب افقی روی هم. بنفش با چشم‌های خسته کنار یخچالِ شبانه به آب و غذا و تلفن نگاه می‌کند و هنوز نمی‌داند چه می‌خواهد. در قاب دوم همان آدمک آرام در تخت خوابیده و وسایل کنار مانده‌اند.",
+  "meaningFa": "وقتی با وجود گزینه‌های مختلف نیازت را تشخیص نمی‌دهی، شاید بدن فقط خواب می‌خواهد.",
+  "fullGenerationPromptEnglish": "Use case: illustration-story. One finished SQUARE watercolor narrative illustration for an adult Persian advice book, understood quickly by a twelve-year-old. Study the attached ORIGINAL BOOK REFERENCES, not our previous generated candidates. Image1 (30) is the PRIMARY PAINT TECHNIQUE reference; Image2 (131) is the adult character/eye reference. Copy their actual hand-painted language: medium broad translucent colored washes within the heads, torsos AND limbs, uneven natural pigment overlap, a few soft pools at edges, visible luminous paper through paint. Controlled handmade outlines in a DARKER SHADE OF EACH LOCAL COLOR, not thick black ink. Light areas stay pale local color with only restrained organic paper highlights, no sloppy white scratches. Moderately saturated, warm harmonious colors. Soft painted background shapes, no crisp detailed gravel/leaves, glossy gradients, plastic, digital 3D, marker, colored pencil, uniform crystalline/mosaic grain or texture filter. Neither washed-out muddy beige nor neon. Match reference30's subtle layered shading and clean silhouettes; match131's simple dark oval eyes and tiny internal white glints, NEVER white sclera or giant anime eyes. Very faint diffuse cheek warmth, not stamped colored circles.\nAll figures are symbolic ADULTS with true CIRCULAR heads (equal height/width, no oval chin), no nose, ears, hair or neck; a small darker local-color crescent separates head from shoulders. Medium adult proportions, neither chubby/chibi nor stick-thin. Smooth neutral torsos/pelvis and medium arms; no musculature, bust, pinched waist, prominent hips or buttocks. A female figure may have just TWO fine upper-outer lashes on the SAME dark oval eyes, never changed eye structure. No clothing or shoes or gender accessories unless story explicitly requires an apron, none requested here. Full bodies/feet and all necessary objects inside generous clean white margins. Every fully visible open hand has exactly THREE fingers plus ONE thumb; natural grips may occlude digits. Coherent furniture/body overlap and correct gaze/contact. Keep same character color, head diameter and body scale across panels. Minimal inhabited setting with only story-serving details. Prefer softly irregular rectangular watercolor edges fading into white like references30/70, not a heavy ink border. If multiple panels: airy white gutters, top-to-bottom order for stacked panels, RIGHT-to-LEFT order for side-by-side. All in-art writing must be the specified short PERSIAN ONLY, naturally connected RTL. No English, numerals, watermark, labels or unrequested captions. Do not copy reference scenes, words, apron, moustache or extra characters. Depict the following particular story clearly, with gentle human wit, not merely a decorative illustration of the quotation.\n\nAdvice being illustrated (do NOT print this English): If you can’t tell what you desperately need, it’s probably sleep.\n\nPARTICULAR STORY:\nTWO horizontal scenes stacked. Same violet adult and modest kitchen/bedroom at NIGHT. TOP: violet yawns with sleepy dark half-lidded eyes, looking indecisively between an untouched sandwich on a plate, a glass of water and a phone set aside on the small kitchen table. Open refrigerator, no brands; crescent moon outside. Thought bubble exactly «نمی‌دونم چی می‌خوام...» No extra food/clutter. BOTTOM: same violet rests peacefully in a normal bed, head fully supported on pillow, blanket covering lower body naturally. Closed eyes as simple curved lines, relieved tiny smile. Same moon/window signals continuation. Phone and untouched snack sit safely on bedside table. No text in second scene. Clear gentle joke: the desperate hunt for something ends in sleep, not more shopping or snacks.\nKeep the visual cause/effect and the exact specified Persian clear; use only a few story-serving props. Make it look painted by the SAME illustrator as references30 and131, not a rendered imitation with a grain overlay.",
+  "fullGenerationPromptEnglishPath": "review-data/wave-162-166-2026-11-02/162/162-a-20261102-v1.full-prompt.txt",
+  "fullGenerationPromptEnglishHash": "9fa03babe70a493ef9e637d0a53995af9a65010cc306937fe44729d69b4ce186",
+  "references": [
+    "references/30.jpg",
+    "references/131.jpg"
+  ],
+  "preflight": {
+    "coreMeaningChecked": true,
+    "selfContainedVisualStory": true,
+    "unrequestedMedicalPromise": false,
+    "readabilityTarget": "12-year-old; short Persian support only"
+  },
+  "outputPath": "book-review/dist/art/162-a-20261102-v1.png",
+  "imageHash": "1c10ba8de860b14ba280a856056d7e52fc71631e3dd38f42ca486126019a5c4a",
+  "sha256": "1c10ba8de860b14ba280a856056d7e52fc71631e3dd38f42ca486126019a5c4a",
+  "width": 1254,
+  "height": 1254,
+  "actualExecutedPromptPath": "review-data/wave-162-166-2026-11-02/162/162-a-20261102-v1.full-prompt.txt",
+  "tool": "Built-in image_gen",
+  "sourceOutputFileName": "exec-2311b791-4a10-45a6-83d0-396a7b992f35.png",
+  "styleReferenceFiles": [
+    {
+      "path": "review-data/wave-162-166-2026-11-02/references/30.jpg",
+      "sha256": "a9339e9c4db1bd2447bc9fb564d76d21a2f0b531c7947ac61064bdbbc048c288",
+      "originalPath": "Images/30.jpg"
+    },
+    {
+      "path": "review-data/wave-162-166-2026-11-02/references/131.jpg",
+      "sha256": "2d41fc7f2bd28e24725fd78830ff251e98a4e92cc1b2de422f0edc8bccca3393",
+      "originalPath": "Images/131.jpg"
+    }
+  ],
+  "qa": {
+    "id": "162-a-20261102-v1",
+    "imageHash": "1c10ba8de860b14ba280a856056d7e52fc71631e3dd38f42ca486126019a5c4a",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-11-02T14:16:19.141494+00:00",
+    "observationsFa": "دو قاب دیده شد؛ سرگردانی کنار غذا و تلفن با خواب آرام پاسخ می‌گیرد. آبرنگ درون بدن و زمینه واضح است؛ پوشیدگی طبیعی تخت و میز وجود دارد. متن فارسی درست است.",
+    "ownerApprovalRequired": true
+  },
+  "rootVisualReview": {
+    "id": "162-a-20261102-v1",
+    "imageHash": "1c10ba8de860b14ba280a856056d7e52fc71631e3dd38f42ca486126019a5c4a",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-11-02T14:16:19.141494+00:00",
+    "observationsFa": "دو قاب دیده شد؛ سرگردانی کنار غذا و تلفن با خواب آرام پاسخ می‌گیرد. آبرنگ درون بدن و زمینه واضح است؛ پوشیدگی طبیعی تخت و میز وجود دارد. متن فارسی درست است.",
+    "ownerApprovalRequired": true
+  }
+}

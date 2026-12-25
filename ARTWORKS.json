@@ -1,5 +1,5 @@
 {
-  "activeWaveId": "wave-157-161-2026-10-19-v1-edits-9",
+  "activeWaveId": "wave-163-168-resume-v1",
   "publishedCurrentAndAncestors": [
     {
       "id": "151-k-v1",
@@ -317,6 +317,180 @@
       "id": "161-d-20261019-v1",
       "image": "art/161-d-20261019-v1.png",
       "imageHash": "61c83a5cfb5f084dcb6278dd084e723d0da5a78a1c3f8a72ac8d61efd2cf88e1",
+      "version": 1
+    },
+    {
+      "id": "162-a-20261102-v1",
+      "image": "art/162-a-20261102-v1.png",
+      "imageHash": "1c10ba8de860b14ba280a856056d7e52fc71631e3dd38f42ca486126019a5c4a",
+      "version": 1
+    },
+    {
+      "id": "162-b-20261102-v1",
+      "image": "art/162-b-20261102-v1.png",
+      "imageHash": "9edf317cc65bc1747e9db3a98a88a681f847b6914803f309c832d29c2c3ee624",
+      "version": 1
+    },
+    {
+      "id": "162-c-20261102-v1",
+      "image": "art/162-c-20261102-v1.png",
+      "imageHash": "4b6d3f78fcbb57a00b8e75413cac3057c0671d452b8abf036021bef70da51258",
+      "version": 1
+    },
+    {
+      "id": "162-c-v2",
+      "image": "art/162-c-v2.png",
+      "imageHash": "2da0bc35713bc92fe5bcdac4d38f4cb8dd3e7f5814833b1434e6f297a0bba358",
+      "version": 2
+    },
+    {
+      "id": "162-d-20261102-v1",
+      "image": "art/162-d-20261102-v1.png",
+      "imageHash": "c0239b0cb9296ea951c11cc2fb62ab829d3a5b9e3418ae8e839d2c2078dd869d",
+      "version": 1
+    },
+    {
+      "id": "163-a-20261102-v1",
+      "image": "art/163-a-20261102-v1.png",
+      "imageHash": "0ce0dba9e51374fde41224bbbc9f611e4d1032cb826bcf0db8d3a87ad6c6efb3",
+      "version": 1
+    },
+    {
+      "id": "163-b-20261102-v1",
+      "image": "art/163-b-20261102-v1.png",
+      "imageHash": "81c24810a15956d76c78b11237c85410e4c9ca805d0345826b7afed3775c1dd6",
+      "version": 1
+    },
+    {
+      "id": "163-c-20261102-v1",
+      "image": "art/163-c-20261102-v1.png",
+      "imageHash": "7d13c8a916b788a81481235d861fb44be4a1b8c1c627650a6cae9fbcda22f6bb",
+      "version": 1
+    },
+    {
+      "id": "163-d-20261102-v1",
+      "image": "art/163-d-20261102-v1.png",
+      "imageHash": "4ba1a1eabb02145d14f5ed4052024ae6b79ee23451ab88f5f0eb9db0e9193cdd",
+      "version": 1
+    },
+    {
+      "id": "164-a-20261102-v1",
+      "image": "art/164-a-20261102-v1.png",
+      "imageHash": "12d918b6f4b4c587cae1368bc351f7bd7f790b61378df6b56bbae2e669970f0f",
+      "version": 1
+    },
+    {
+      "id": "164-b-20261102-v1",
+      "image": "art/164-b-20261102-v1.png",
+      "imageHash": "6d693fded93d9141134d6fd98db7f9f120f63ecdbf41b4d1b53ae14aa2de7854",
+      "version": 1
+    },
+    {
+      "id": "164-c-20261102-v1",
+      "image": "art/164-c-20261102-v1.png",
+      "imageHash": "cf795cc012800d9ea7c2de44d7cb1e89223c126b252244cad230fcd7eaaad5be",
+      "version": 1
+    },
+    {
+      "id": "164-d-20261102-v1",
+      "image": "art/164-d-20261102-v1.png",
+      "imageHash": "92a64b07bee11e591a1a89d63ce01fd36211930c9aa080f75cf611f73405a9b9",
+      "version": 1
+    },
+    {
+      "id": "165-a-20261102-v1",
+      "image": "art/165-a-20261102-v1.png",
+      "imageHash": "de6c357c6a67293d6316d98cc84d090303a318ea8fd4f0fccbc47082c83ee002",
+      "version": 1
+    },
+    {
+      "id": "165-b-20261102-v1",
+      "image": "art/165-b-20261102-v1.png",
+      "imageHash": "9196d1e4b9b346a50647d6fa546f214a58010a998ee3cb2ff8be1e8c8e065ac6",
+      "version": 1
+    },
+    {
+      "id": "165-c-20261102-v1",
+      "image": "art/165-c-20261102-v1.png",
+      "imageHash": "9defb6c39d3707aff0f334107faa2aaea26ca64c703436b15871710620e16e7c",
+      "version": 1
+    },
+    {
+      "id": "165-d-20261102-v1",
+      "image": "art/165-d-20261102-v1.png",
+      "imageHash": "d3ebcb9e0455db239d5506824d38cec9eeb1d5116b172bd447100265b16e6db9",
+      "version": 1
+    },
+    {
+      "id": "166-a-20261102-v1",
+      "image": "art/166-a-20261102-v1.png",
+      "imageHash": "7023225c072751a74bd8248ad9090af439741bbc9b7590fe94cd59463ea00be3",
+      "version": 1
+    },
+    {
+      "id": "166-b-20261102-v1",
+      "image": "art/166-b-20261102-v1.png",
+      "imageHash": "1b9a76f85ca2c8749aeff671dff13e27c2179815322f37e17b3c7756be91aed0",
+      "version": 1
+    },
+    {
+      "id": "166-c-20261102-v1",
+      "image": "art/166-c-20261102-v1.png",
+      "imageHash": "9d59393760fa6c370b033fad2a7bd33de3949336da92b53d71ca5de2fb5d4218",
+      "version": 1
+    },
+    {
+      "id": "166-d-20261102-v1",
+      "image": "art/166-d-20261102-v1.png",
+      "imageHash": "27ba5def3e392d57ddc84530032202e3d71397461554a0cc9b8192268783d844",
+      "version": 1
+    },
+    {
+      "id": "167-a-20261102-v1",
+      "image": "art/167-a-20261102-v1.png",
+      "imageHash": "de4a07d54ee5cd72588fb51913756ba2515e4388f08d6c5719ef38e01b76456e",
+      "version": 1
+    },
+    {
+      "id": "167-b-20261102-v1",
+      "image": "art/167-b-20261102-v1.png",
+      "imageHash": "69c865277f2c9d3bf4660f9db5eca1b88eb78c9087a0cc90c5d2bec571dc851f",
+      "version": 1
+    },
+    {
+      "id": "167-c-20261102-v1",
+      "image": "art/167-c-20261102-v1.png",
+      "imageHash": "265143cd3cdb3bfd5b5c91e32db94d1b75252743b1de5a96e13844931308a866",
+      "version": 1
+    },
+    {
+      "id": "167-d-20261102-v1",
+      "image": "art/167-d-20261102-v1.png",
+      "imageHash": "b2a6afa9d6b276638f66699f8ad5d613431ebd602438db9976849403a9a1fbab",
+      "version": 1
+    },
+    {
+      "id": "168-a-20261102-v1",
+      "image": "art/168-a-20261102-v1.png",
+      "imageHash": "bc6a29f56c5a0af8be5e746ed489ee557173b756a616c9bb36d38f8bba29823a",
+      "version": 1
+    },
+    {
+      "id": "168-b-20261102-v1",
+      "image": "art/168-b-20261102-v1.png",
+      "imageHash": "50c2a7262e1bec08be2e74258e26875b86e76e3496dbb2549cd11fd271c3f120",
+      "version": 1
+    },
+    {
+      "id": "168-c-20261102-v1",
+      "image": "art/168-c-20261102-v1.png",
+      "imageHash": "dbe9a98e8755b2944cf617f7c7eec557260b19db0d974251942b9a91927a8c1f",
+      "version": 1
+    },
+    {
+      "id": "168-d-20261102-v1",
+      "image": "art/168-d-20261102-v1.png",
+      "imageHash": "7bb481f2c5870ec09fcf5a9c11739db41fe8821bc92708f14003db33c3c118e2",
       "version": 1
     }
   ],

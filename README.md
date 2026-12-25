@@ -2,11 +2,18 @@
 
 A Persian, right-to-left review studio for a 460-sentence illustrated book. Each original image is linked to its complete English generation prompt, feedback, revision history and final Excel entry.
 
+**Current review:** sentences **163–168**, four separate full-quality candidates per sentence (**24 images**), plus **162 C version 2** for the saved room-continuity/tired-face correction. New work awaits owner review; readiness does not imply final approval. The eleven approved images for 151–161 remain preserved.
+
+**مرحلهٔ فعلی:** برای هر جملهٔ ۱۶۳ تا ۱۶۸ چهار طرح آماده است؛ ویرایش ۱۶۲C نسخهٔ ۲ نیز در تاریخچه موجود است. انتخاب نهایی فقط با تأیید مالک انجام می‌شود.
+
+The new artwork and full English prompts are in `review-data/wave-163-168-resume/`; the 162 correction and its exact executed prompts are in `review-data/wave-162-166-2026-11-02/162/`. Standalone final specifications are distinct from actual submitted generation/edit prompts. The bundled `references/30.jpg` and `references/131.jpg` in these batches are size-efficient style input copies of the owner's originals, whose full-resolution source archive remains unchanged. Current candidate metadata binds artwork, prompt and visual-review hashes. Unpublished rejected draft PNGs are kept locally, not presented as published versions.
+
+
 **Private repository:** [zuziai/excellent-advice-studio](https://github.com/zuziai/excellent-advice-studio). GitHub access is required to clone it. [TRANSFER.json](TRANSFER.json) records the included snapshot and validation results.
 
 [شروع سریع فارسی](#شروع-سریع-فارسی) · [English setup](#english-setup) · [Review workflow](#review-workflow) · [Files](#files-and-data-contracts) · [Verification](#verification) · [Troubleshooting](#troubleshooting) · [Reproduction](#reproduction-and-scope)
 
-![گالریِ موج کامل: چهار طرح برای هر جملهٔ ۱۵۷ تا ۱۶۱](docs/review-wave-157-161.jpg)
+![نمونهٔ گالریِ مرحلهٔ پیشین: جملات ۱۵۷ تا ۱۶۱](docs/review-wave-157-161.jpg)
 
 ## شروع سریع فارسی
 

@@ -1,0 +1,66 @@
+{
+  "id": "162-d-20261102-v1",
+  "sentenceId": 162,
+  "version": 1,
+  "titleFa": "جواب روی تخت است",
+  "summaryFa": "جست‌وجوگر خسته حتی زیر تخت را می‌گردد؛ دوستش خودِ تخت را نشان می‌دهد.",
+  "storyFa": "آدمک زردِ خواب‌آلود با بدن صاف کنار تخت ایستاده و دنبال نیاز نامعلومش می‌گردد. دوست بنفش به بالش روی تخت اشاره می‌کند.",
+  "meaningFa": "گاهی جوابِ سرگردانی، نزدیک و ساده است: استراحت و خواب.",
+  "fullGenerationPromptEnglish": "Use case: illustration-story. One finished SQUARE watercolor narrative illustration for an adult Persian advice book, understood quickly by a twelve-year-old. Study the attached ORIGINAL BOOK REFERENCES, not our previous generated candidates. Image1 (30) is the PRIMARY PAINT TECHNIQUE reference; Image2 (131) is the adult character/eye reference. Copy their actual hand-painted language: medium broad translucent colored washes within the heads, torsos AND limbs, uneven natural pigment overlap, a few soft pools at edges, visible luminous paper through paint. Controlled handmade outlines in a DARKER SHADE OF EACH LOCAL COLOR, not thick black ink. Light areas stay pale local color with only restrained organic paper highlights, no sloppy white scratches. Moderately saturated, warm harmonious colors. Soft painted background shapes, no crisp detailed gravel/leaves, glossy gradients, plastic, digital 3D, marker, colored pencil, uniform crystalline/mosaic grain or texture filter. Neither washed-out muddy beige nor neon. Match reference30's subtle layered shading and clean silhouettes; match131's simple dark oval eyes and tiny internal white glints, NEVER white sclera or giant anime eyes. Very faint diffuse cheek warmth, not stamped colored circles.\nAll figures are symbolic ADULTS with true CIRCULAR heads (equal height/width, no oval chin), no nose, ears, hair or neck; a small darker local-color crescent separates head from shoulders. Medium adult proportions, neither chubby/chibi nor stick-thin. Smooth neutral torsos/pelvis and medium arms; no musculature, bust, pinched waist, prominent hips or buttocks. A female figure may have just TWO fine upper-outer lashes on the SAME dark oval eyes, never changed eye structure. No clothing or shoes or gender accessories unless story explicitly requires an apron, none requested here. Full bodies/feet and all necessary objects inside generous clean white margins. Every fully visible open hand has exactly THREE fingers plus ONE thumb; natural grips may occlude digits. Coherent furniture/body overlap and correct gaze/contact. Keep same character color, head diameter and body scale across panels. Minimal inhabited setting with only story-serving details. Prefer softly irregular rectangular watercolor edges fading into white like references30/70, not a heavy ink border. If multiple panels: airy white gutters, top-to-bottom order for stacked panels, RIGHT-to-LEFT order for side-by-side. All in-art writing must be the specified short PERSIAN ONLY, naturally connected RTL. No English, numerals, watermark, labels or unrequested captions. Do not copy reference scenes, words, apron, moustache or extra characters. Depict the following particular story clearly, with gentle human wit, not merely a decorative illustration of the quotation.\n\nAdvice being illustrated (do NOT print this English): If you can’t tell what you desperately need, it’s probably sleep.\n\nPARTICULAR STORY:\nONE square gently comic bedroom scene, full bodies. Sleepy YELLOW adult stands fully upright nearly front-facing BESIDE a bed, tilting only the head down toward the space under it as though searching for an unnamed need; visible round head, tired brows, one hand supporting chin, no cramped body clipping under furniture. Bubble «نه گشنمه، نه تشنه...» Calm VIOLET adult stands on the other side of the bed and points clearly at the visible SOFT PILLOW ON TOP of the mattress, smiling kindly, says «بالاش رو امتحان کن!» Yellow begins to look up toward that pillow. Small night moon in window. No lost keys, money, shopping objects or extra symbols; this is about sleepy futile searching. Clear humorous bed/pillow focus, neutral bodies.\nKeep the visual cause/effect and the exact specified Persian clear; use only a few story-serving props. Make it look painted by the SAME illustrator as references30 and131, not a rendered imitation with a grain overlay.\nANATOMY PRIORITY FROM OWNER: Absolutely NO visible buttock/bottom bulge, hip flare, breast shape, narrow waist or S-shaped feminine silhouette. Every adult, including figures with eyelashes, has the SAME straight-sided medium-width neutral torso and pelvis. Carry the side contour smoothly straight from ribs through hips to legs, no separate rear bump even when bending or sitting. Eyelashes alone indicate female identity; never gendered anatomy. This overrides any anatomical ambiguity in a reference.\n\nFinal anatomy: full standing front-facing neutral torso/pelvis, NO kneeling or buttock/hip bulge. Exactly two arms and two hands; no extra table hand. Other sleeping scene remains naturally covered by bedding.",
+  "fullGenerationPromptEnglishPath": "review-data/wave-162-166-2026-11-02/162/162-d-20261102-v1.full-prompt.txt",
+  "fullGenerationPromptEnglishHash": "3a01aae143a186bd059c67394346087d5196af4642a1824a2f9c7e7b6dbc0fb8",
+  "references": [
+    "references/30.jpg",
+    "references/131.jpg"
+  ],
+  "preflight": {
+    "coreMeaningChecked": true,
+    "selfContainedVisualStory": true,
+    "unrequestedMedicalPromise": false,
+    "readabilityTarget": "12-year-old; short Persian support only"
+  },
+  "outputPath": "book-review/dist/art/162-d-20261102-v1.png",
+  "imageHash": "c0239b0cb9296ea951c11cc2fb62ab829d3a5b9e3418ae8e839d2c2078dd869d",
+  "sha256": "c0239b0cb9296ea951c11cc2fb62ab829d3a5b9e3418ae8e839d2c2078dd869d",
+  "width": 1254,
+  "height": 1254,
+  "actualExecutedPromptPath": "review-data/wave-162-166-2026-11-02/162/162-d-20261102-v1.full-prompt.txt",
+  "tool": "Built-in image_gen",
+  "sourceOutputFileName": "exec-01b52e8e-c064-485d-bab1-63e7d92f53d9.png",
+  "styleReferenceFiles": [
+    {
+      "path": "review-data/wave-162-166-2026-11-02/references/30.jpg",
+      "sha256": "a9339e9c4db1bd2447bc9fb564d76d21a2f0b531c7947ac61064bdbbc048c288",
+      "originalPath": "Images/30.jpg"
+    },
+    {
+      "path": "review-data/wave-162-166-2026-11-02/references/131.jpg",
+      "sha256": "2d41fc7f2bd28e24725fd78830ff251e98a4e92cc1b2de422f0edc8bccca3393",
+      "originalPath": "Images/131.jpg"
+    }
+  ],
+  "fullGenerationPromptRole": "Consolidated full image specification after pose correction; actual original generation and edit prompts separately retained.",
+  "executedPromptPaths": [
+    "review-data/wave-162-166-2026-11-02/162/162-d-20261102-v1.executed-generation.en.txt",
+    "review-data/wave-162-166-2026-11-02/162/162-d-20261102-v1.executed-generation.en.txt",
+    "review-data/wave-162-166-2026-11-02/162/162-d-20261102-v1.executed-pose-edit.en.txt"
+  ],
+  "qa": {
+    "id": "162-d-20261102-v1",
+    "imageHash": "c0239b0cb9296ea951c11cc2fb62ab829d3a5b9e3418ae8e839d2c2078dd869d",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-11-03T03:20:27.614520+00:00",
+    "observationsFa": "هر دو بدن ایستاده و خنثی‌اند؛ ژست زانو‌زده و برجستگی پشت حذف شده است. اشاره به بالش و دیالوگ مفهوم نیاز به خواب را می‌رساند.",
+    "ownerApprovalRequired": true
+  },
+  "rootVisualReview": {
+    "id": "162-d-20261102-v1",
+    "imageHash": "c0239b0cb9296ea951c11cc2fb62ab829d3a5b9e3418ae8e839d2c2078dd869d",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-11-03T03:20:27.614520+00:00",
+    "observationsFa": "هر دو بدن ایستاده و خنثی‌اند؛ ژست زانو‌زده و برجستگی پشت حذف شده است. اشاره به بالش و دیالوگ مفهوم نیاز به خواب را می‌رساند.",
+    "ownerApprovalRequired": true
+  }
+}

@@ -1,9 +1,9 @@
 {
   "format": "excellent-advice-feedback",
   "version": 1,
-  "waveId": "wave-157-161-2026-10-19-v1-edits-9",
+  "waveId": "wave-163-168-resume-v1",
   "styleVersion": "style-2026-10-19-user-refinements",
-  "exportedAt": "2026-11-02T13:31:22.473Z",
+  "exportedAt": "2026-12-25T07:02:49.529931+00:00",
   "records": [
     {
       "sentenceId": 151,
@@ -934,7 +934,7 @@
     },
     {
       "sentenceId": 154,
-      "waveId": "wave-157-161-2026-10-19-v1-edits-9",
+      "waveId": "wave-163-168-resume-v1",
       "candidateIds": [
         "154-a-20261019-v1",
         "154-b-20261019-v1",
@@ -1077,7 +1077,7 @@
       ],
       "status": "approved",
       "chosenIdeaId": "155-b-20261019-v2",
-      "waveId": "wave-157-161-2026-10-19-v1-edits-9",
+      "waveId": "wave-163-168-resume-v1",
       "candidateIds": [
         "155-a-20261019-v1",
         "155-b-20261019-v2",
@@ -1153,7 +1153,7 @@
       ],
       "status": "approved",
       "chosenIdeaId": "156-d-20261019-v2",
-      "waveId": "wave-157-161-2026-10-19-v1-edits-9",
+      "waveId": "wave-163-168-resume-v1",
       "candidateIds": [
         "156-a-20261019-v1",
         "156-b-20261019-v1",
@@ -1354,7 +1354,7 @@
       ],
       "status": "approved",
       "chosenIdeaId": "157-d-20261019-v2",
-      "waveId": "wave-157-161-2026-10-19-v1-edits-9",
+      "waveId": "wave-163-168-resume-v1",
       "candidateIds": [
         "157-a-20261019-v1",
         "157-b-20261019-v2",
@@ -1446,11 +1446,49 @@
             "chosenIdeaId": "158-c-20261019-v1",
             "submittedAt": "2026-10-20T09:05:51.772Z"
           }
+        },
+        {
+          "status": "approved",
+          "chosenIdeaId": "158-c-20261021-v2",
+          "revisionRequest": null,
+          "revisionProgress": null,
+          "batchRequest": null,
+          "ideaNotes": {
+            "158-c-20261019-v1": "انگشت ها مشکل دارند.... نباید یه اشتباه مدام تکرار بشه. تو هر بار قبل از ارائه تصویر باید مطمئن بشی که این اشتباه رو تکرار نکنی "
+          },
+          "note": "",
+          "customIdea": "",
+          "requestedVariants": null,
+          "updatedAt": "2026-10-21T07:16:46.380Z"
+        },
+        {
+          "status": "pending",
+          "chosenIdeaId": null,
+          "revisionRequest": null,
+          "revisionProgress": null,
+          "batchRequest": null,
+          "ideaNotes": {
+            "158-c-20261019-v1": "انگشت ها مشکل دارند.... نباید یه اشتباه مدام تکرار بشه. تو هر بار قبل از ارائه تصویر باید مطمئن بشی که این اشتباه رو تکرار نکنی "
+          },
+          "note": "",
+          "customIdea": "",
+          "requestedVariants": null,
+          "updatedAt": "2026-10-21T07:16:46.380Z"
+        },
+        {
+          "status": "approved",
+          "chosenIdeaId": "158-c-20261021-v2",
+          "updatedAt": "2026-10-21T07:16:46.380Z",
+          "waveId": "wave-162-166-2026-11-02-progress-01",
+          "ideaNotes": {
+            "158-c-20261019-v1": "انگشت ها مشکل دارند.... نباید یه اشتباه مدام تکرار بشه. تو هر بار قبل از ارائه تصویر باید مطمئن بشی که این اشتباه رو تکرار نکنی "
+          },
+          "note": ""
         }
       ],
       "status": "approved",
       "chosenIdeaId": "158-c-20261021-v2",
-      "waveId": "wave-157-161-2026-10-19-v1-edits-9",
+      "waveId": "wave-163-168-resume-v1",
       "candidateIds": [
         "158-a-20261019-v1",
         "158-b-20261019-v1",
@@ -1477,6 +1515,10 @@
         "revisionRequestId": "bd491c3b-c77b-4b45-8abe-c6dd018298b0",
         "version": 2,
         "publishedAt": "2026-10-21T06:36:03.986768+00:00"
+      },
+      "reviewMigration": {
+        "automatic": true,
+        "appliedAt": "2026-12-24T20:40:26.413Z"
       },
       "decisionIntent": {
         "id": "6fcdca20-8eef-4e58-8cdd-a52fe5029d86",
@@ -1604,11 +1646,52 @@
           "customIdea": "",
           "requestedVariants": null,
           "updatedAt": "2026-11-02T13:23:05.770849+00:00"
+        },
+        {
+          "status": "approved",
+          "chosenIdeaId": "159-a-20261102-v3",
+          "revisionRequest": null,
+          "revisionProgress": null,
+          "batchRequest": null,
+          "ideaNotes": {
+            "159-a-20261019-v1": "ببین یک کلاه آفتابی و یک کوله و باطوم های کوهنوردی کافیه. کاراکترهای من بدن رنگی دارند و پوشش خاصی ندارند",
+            "159-a-20261021-v2": "این تصویر خوبه اما کف جاده یا قسسمتهای یدگه انقدر شارپه که شبیه حالت نقاشی با آبرنگ نیست دیگه اصلا.... ضمنا بدن آدمک هارو طوری طراحی نکن که عضلات مشخص باشه "
+          },
+          "note": "",
+          "customIdea": "",
+          "requestedVariants": null,
+          "updatedAt": "2026-11-03T03:22:50.085Z"
+        },
+        {
+          "status": "pending",
+          "chosenIdeaId": null,
+          "revisionRequest": null,
+          "revisionProgress": null,
+          "batchRequest": null,
+          "ideaNotes": {
+            "159-a-20261019-v1": "ببین یک کلاه آفتابی و یک کوله و باطوم های کوهنوردی کافیه. کاراکترهای من بدن رنگی دارند و پوشش خاصی ندارند",
+            "159-a-20261021-v2": "این تصویر خوبه اما کف جاده یا قسسمتهای یدگه انقدر شارپه که شبیه حالت نقاشی با آبرنگ نیست دیگه اصلا.... ضمنا بدن آدمک هارو طوری طراحی نکن که عضلات مشخص باشه "
+          },
+          "note": "",
+          "customIdea": "",
+          "requestedVariants": null,
+          "updatedAt": "2026-11-03T03:22:50.085Z"
+        },
+        {
+          "status": "approved",
+          "chosenIdeaId": "159-a-20261102-v3",
+          "updatedAt": "2026-11-03T03:22:50.085Z",
+          "waveId": "wave-162-166-2026-11-02-progress-01",
+          "ideaNotes": {
+            "159-a-20261019-v1": "ببین یک کلاه آفتابی و یک کوله و باطوم های کوهنوردی کافیه. کاراکترهای من بدن رنگی دارند و پوشش خاصی ندارند",
+            "159-a-20261021-v2": "این تصویر خوبه اما کف جاده یا قسسمتهای یدگه انقدر شارپه که شبیه حالت نقاشی با آبرنگ نیست دیگه اصلا.... ضمنا بدن آدمک هارو طوری طراحی نکن که عضلات مشخص باشه "
+          },
+          "note": ""
         }
       ],
       "status": "approved",
       "chosenIdeaId": "159-a-20261102-v3",
-      "waveId": "wave-157-161-2026-10-19-v1-edits-9",
+      "waveId": "wave-163-168-resume-v1",
       "candidateIds": [
         "159-a-20261102-v3",
         "159-b-20261019-v1",
@@ -1619,7 +1702,7 @@
       "revisionProgress": null,
       "batchRequest": null,
       "requestedVariants": null,
-      "updatedAt": "2026-11-02T13:29:00.642Z",
+      "updatedAt": "2026-11-03T03:22:50.085Z",
       "latestRevisionResults": [
         {
           "ideaId": "159-a-20261021-v2",
@@ -1645,7 +1728,7 @@
       },
       "reviewMigration": {
         "automatic": true,
-        "appliedAt": "2026-11-02T13:23:20.314Z"
+        "appliedAt": "2026-12-24T20:40:26.413Z"
       },
       "decisionIntent": {
         "id": "5d128fc8-a6bd-4e43-9fe6-88a4ec65e99b",
@@ -1777,7 +1860,7 @@
       ],
       "status": "approved",
       "chosenIdeaId": "160-b-20261102-v3",
-      "waveId": "wave-157-161-2026-10-19-v1-edits-9",
+      "waveId": "wave-163-168-resume-v1",
       "candidateIds": [
         "160-a-20261019-v1",
         "160-b-20261102-v3",
@@ -1788,7 +1871,7 @@
       "revisionProgress": null,
       "batchRequest": null,
       "requestedVariants": null,
-      "updatedAt": "2026-11-02T13:30:46.383Z",
+      "updatedAt": "2026-11-03T03:22:50.022Z",
       "latestRevisionResults": [
         {
           "ideaId": "160-b-20261021-v2",
@@ -1964,7 +2047,7 @@
       ],
       "status": "approved",
       "chosenIdeaId": "161-a-20261021-v3",
-      "waveId": "wave-157-161-2026-10-19-v1-edits-9",
+      "waveId": "wave-163-168-resume-v1",
       "candidateIds": [
         "161-a-20261021-v3",
         "161-b-20261019-v1",
@@ -2009,6 +2092,203 @@
         "chosenIdeaId": "161-a-20261021-v3",
         "submittedAt": "2026-11-02T12:55:50.835Z"
       }
+    },
+    {
+      "sentenceId": 162,
+      "ideaNotes": {
+        "162-c-20261102-v1": "باید در تصویر بالا و پایین جایگاه هیچ چیز تغییر نکند و رختخواب به چپ و راست حرکت نکند یا میزی که پازل روی آن است به چنجره نزدیک یا دور نشود. ضمنا گوشه میز برای دیده شدن پای آدمک برش خورده انگار!!! . چهره آدمک هم باید با چشم هایی که زیرش گود افتاده و کلافست باشه"
+      },
+      "note": "",
+      "history": [
+        {
+          "sentenceId": 162,
+          "ideaNotes": {
+            "162-c-20261102-v1": "باید در تصویر بالا و پایین جایگاه هیچ چیز تغییر نکند و رختخواب به چپ و راست حرکت نکند یا میزی که پازل روی آن است به چنجره نزدیک یا دور نشود. ضمنا گوشه میز برای دیده شدن پای آدمک برش خورده انگار!!! . چهره آدمک هم باید با چشم هایی که زیرش گود افتاده و کلافست باشه"
+          },
+          "note": "",
+          "status": "revise",
+          "chosenIdeaId": "162-c-20261102-v1",
+          "waveId": "wave-163-168-resume-progress-01",
+          "candidateIds": [
+            "162-a-20261102-v1",
+            "162-b-20261102-v1",
+            "162-c-20261102-v1",
+            "162-d-20261102-v1"
+          ],
+          "revisionRequest": {
+            "requestId": "9152437e-a283-4751-8efa-2136a7f81410",
+            "baseIdeaId": "162-c-20261102-v1",
+            "baseVersion": 1,
+            "comment": "باید در تصویر بالا و پایین جایگاه هیچ چیز تغییر نکند و رختخواب به چپ و راست حرکت نکند یا میزی که پازل روی آن است به چنجره نزدیک یا دور نشود. ضمنا گوشه میز برای دیده شدن پای آدمک برش خورده انگار!!! . چهره آدمک هم باید با چشم هایی که زیرش گود افتاده و کلافست باشه",
+            "submittedAt": "2026-12-24T22:04:55.723Z"
+          },
+          "revisionProgress": {
+            "requestId": "9152437e-a283-4751-8efa-2136a7f81410",
+            "status": "in_progress",
+            "message": "اصلاح چیدمان ثابت دو قاب، میز سالم و چهرهٔ خسته طبق درخواست شما.",
+            "updatedAt": "2026-12-24T22:08:32.485166+00:00"
+          },
+          "batchRequest": null,
+          "requestedVariants": null,
+          "updatedAt": "2026-12-24T22:04:55.723Z",
+          "decisionIntent": {
+            "id": "8666856b-1fa8-405d-aae1-a3e63b5b366f",
+            "status": "revise",
+            "chosenIdeaId": "162-c-20261102-v1",
+            "submittedAt": "2026-12-24T22:04:55.723Z"
+          }
+        }
+      ],
+      "status": "pending",
+      "chosenIdeaId": null,
+      "waveId": "wave-163-168-resume-v1",
+      "candidateIds": [
+        "162-a-20261102-v1",
+        "162-b-20261102-v1",
+        "162-c-v2",
+        "162-d-20261102-v1"
+      ],
+      "revisionRequest": null,
+      "revisionProgress": null,
+      "batchRequest": null,
+      "requestedVariants": null,
+      "updatedAt": "2026-12-24T22:20:02.797468+00:00",
+      "latestRevisionResults": [
+        {
+          "ideaId": "162-c-v2",
+          "parentIdeaId": "162-c-20261102-v1",
+          "revisionRequestId": "9152437e-a283-4751-8efa-2136a7f81410",
+          "version": 2,
+          "publishedAt": "2026-12-24T22:20:02.797468+00:00"
+        }
+      ],
+      "latestRevisionResult": {
+        "ideaId": "162-c-v2",
+        "parentIdeaId": "162-c-20261102-v1",
+        "revisionRequestId": "9152437e-a283-4751-8efa-2136a7f81410",
+        "version": 2,
+        "publishedAt": "2026-12-24T22:20:02.797468+00:00"
+      }
+    },
+    {
+      "sentenceId": 163,
+      "ideaNotes": {},
+      "note": "",
+      "history": [],
+      "status": "pending",
+      "chosenIdeaId": null,
+      "waveId": "wave-163-168-resume-v1",
+      "candidateIds": [
+        "163-a-20261102-v1",
+        "163-b-20261102-v1",
+        "163-c-20261102-v1",
+        "163-d-20261102-v1"
+      ],
+      "revisionRequest": null,
+      "revisionProgress": null,
+      "batchRequest": null,
+      "requestedVariants": null,
+      "updatedAt": "2026-12-24T22:16:31.102548+00:00"
+    },
+    {
+      "sentenceId": 164,
+      "ideaNotes": {},
+      "note": "",
+      "history": [],
+      "status": "pending",
+      "chosenIdeaId": null,
+      "waveId": "wave-163-168-resume-v1",
+      "candidateIds": [
+        "164-a-20261102-v1",
+        "164-b-20261102-v1",
+        "164-c-20261102-v1",
+        "164-d-20261102-v1"
+      ],
+      "revisionRequest": null,
+      "revisionProgress": null,
+      "batchRequest": null,
+      "requestedVariants": null,
+      "updatedAt": "2026-12-25T06:39:37.183603+00:00"
+    },
+    {
+      "sentenceId": 165,
+      "ideaNotes": {},
+      "note": "",
+      "history": [],
+      "status": "pending",
+      "chosenIdeaId": null,
+      "waveId": "wave-163-168-resume-v1",
+      "candidateIds": [
+        "165-a-20261102-v1",
+        "165-b-20261102-v1",
+        "165-c-20261102-v1",
+        "165-d-20261102-v1"
+      ],
+      "revisionRequest": null,
+      "revisionProgress": null,
+      "batchRequest": null,
+      "requestedVariants": null,
+      "updatedAt": "2026-12-25T06:53:07.144789+00:00"
+    },
+    {
+      "sentenceId": 166,
+      "ideaNotes": {},
+      "note": "",
+      "history": [],
+      "status": "pending",
+      "chosenIdeaId": null,
+      "waveId": "wave-163-168-resume-v1",
+      "candidateIds": [
+        "166-a-20261102-v1",
+        "166-b-20261102-v1",
+        "166-c-20261102-v1",
+        "166-d-20261102-v1"
+      ],
+      "revisionRequest": null,
+      "revisionProgress": null,
+      "batchRequest": null,
+      "requestedVariants": null,
+      "updatedAt": "2026-12-25T06:59:51.769103+00:00"
+    },
+    {
+      "sentenceId": 167,
+      "ideaNotes": {},
+      "note": "",
+      "history": [],
+      "status": "pending",
+      "chosenIdeaId": null,
+      "waveId": "wave-163-168-resume-v1",
+      "candidateIds": [
+        "167-a-20261102-v1",
+        "167-b-20261102-v1",
+        "167-c-20261102-v1",
+        "167-d-20261102-v1"
+      ],
+      "revisionRequest": null,
+      "revisionProgress": null,
+      "batchRequest": null,
+      "requestedVariants": null,
+      "updatedAt": "2026-12-25T07:00:02.244168+00:00"
+    },
+    {
+      "sentenceId": 168,
+      "ideaNotes": {},
+      "note": "",
+      "history": [],
+      "status": "pending",
+      "chosenIdeaId": null,
+      "waveId": "wave-163-168-resume-v1",
+      "candidateIds": [
+        "168-a-20261102-v1",
+        "168-b-20261102-v1",
+        "168-c-20261102-v1",
+        "168-d-20261102-v1"
+      ],
+      "revisionRequest": null,
+      "revisionProgress": null,
+      "batchRequest": null,
+      "requestedVariants": null,
+      "updatedAt": "2026-12-25T07:02:49.529931+00:00"
     }
   ],
   "sentences": [
@@ -2381,6 +2661,335 @@
           "title": "ابزار را می‌خریم؛ فکر را می‌سازیم",
           "titleFa": "ابزار را می‌خریم؛ فکر را می‌سازیم",
           "image": "art/161-d-20261019-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "english": "If you can’t tell what you desperately need, it’s probably sleep.",
+      "persian": "اگه نمی‌فهمی به چی شدیداً نیاز داری، احتمالاً خوابه.",
+      "ideas": [
+        {
+          "id": "162-a-20261102-v1",
+          "title": "جوابِ نیمه‌شب",
+          "titleFa": "جوابِ نیمه‌شب",
+          "image": "art/162-a-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "162-b-20261102-v1",
+          "title": "چیزی که در قفسه نبود",
+          "titleFa": "چیزی که در قفسه نبود",
+          "image": "art/162-b-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "162-c-v2",
+          "title": "قطعهٔ گمشده",
+          "titleFa": "قطعهٔ گمشده",
+          "image": "art/162-c-v2.png",
+          "version": 2,
+          "parentIdeaId": "162-c-20261102-v1",
+          "revisionRequestId": "9152437e-a283-4751-8efa-2136a7f81410",
+          "batchRequestId": null
+        },
+        {
+          "id": "162-d-20261102-v1",
+          "title": "جواب روی تخت است",
+          "titleFa": "جواب روی تخت است",
+          "image": "art/162-d-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        }
+      ]
+    },
+    {
+      "id": 163,
+      "english": "Ignore what others may be thinking of you because they aren’t thinking of you.",
+      "persian": "درگیر این نباش که بقیه درباره‌ات چی فکر می‌کنن؛ چون اصلاً به تو فکر نمی‌کنن.",
+      "ideas": [
+        {
+          "id": "163-a-20261102-v1",
+          "title": "نورافکنِ خیالی",
+          "titleFa": "نورافکنِ خیالی",
+          "image": "art/163-a-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "163-b-20261102-v1",
+          "title": "یک قطره قهوه، هزار فکر",
+          "titleFa": "یک قطره قهوه، هزار فکر",
+          "image": "art/163-b-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "163-c-20261102-v1",
+          "title": "نیمکتِ بی‌تماشاچی",
+          "titleFa": "نیمکتِ بی‌تماشاچی",
+          "image": "art/163-c-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "163-d-20261102-v1",
+          "title": "بعد از آن حرف",
+          "titleFa": "بعد از آن حرف",
+          "image": "art/163-d-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        }
+      ]
+    },
+    {
+      "id": 164,
+      "english": "Writing down one thing you are grateful for each day is the cheapest possible therapy ever.",
+      "persian": "هر روز نوشتن یه چیزی که بابتش شکرگزاری، ارزون‌ترین درمان ممکنه.",
+      "ideas": [
+        {
+          "id": "164-a-20261102-v1",
+          "title": "همین مهربانی کوچک",
+          "titleFa": "همین مهربانی کوچک",
+          "image": "art/164-a-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "164-b-20261102-v1",
+          "title": "صفحه‌ای که روز را عوض کرد",
+          "titleFa": "صفحه‌ای که روز را عوض کرد",
+          "image": "art/164-b-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "164-c-20261102-v1",
+          "title": "یک خوبی در هر برگه",
+          "titleFa": "یک خوبی در هر برگه",
+          "image": "art/164-c-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "164-d-20261102-v1",
+          "title": "یک خط در پایان روز",
+          "titleFa": "یک خط در پایان روز",
+          "image": "art/164-d-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "english": "If you meet a jerk, ignore them. If you meet jerks everywhere every day, look deeper into yourself.",
+      "persian": "اگه با یه آدم عوضی روبه‌رو شدی، بی‌خیالش شو. اگه هر روز و همه‌جا به آدم‌های عوضی برمی‌خوری، عمیق‌تر به خودت نگاه کن.",
+      "ideas": [
+        {
+          "id": "165-a-20261102-v1",
+          "title": "صف از کجا شروع می‌شود؟",
+          "titleFa": "صف از کجا شروع می‌شود؟",
+          "image": "art/165-a-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "165-b-20261102-v1",
+          "title": "شیشهٔ نگاه خودم",
+          "titleFa": "شیشهٔ نگاه خودم",
+          "image": "art/165-b-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "165-c-20261102-v1",
+          "title": "بارِ تیغ‌دارِ خودم",
+          "titleFa": "بارِ تیغ‌دارِ خودم",
+          "image": "art/165-c-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "165-d-20261102-v1",
+          "title": "یک نفر یا همه؟",
+          "titleFa": "یک نفر یا همه؟",
+          "image": "art/165-d-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "english": "It is much easier to change how you think by changing your behavior than it is to change your behavior by changing how you think. Act out the change you seek.",
+      "persian": "عوض کردن فکرت با تغییر رفتارت، خیلی راحت‌تر از عوض کردن رفتارت با تغییر فکرته. تغییری رو که می‌خوای، توی عمل شروع کن.",
+      "ideas": [
+        {
+          "id": "166-a-20261102-v1",
+          "title": "یک سلام، بعد یک فکر تازه",
+          "titleFa": "یک سلام، بعد یک فکر تازه",
+          "image": "art/166-a-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "166-b-20261102-v1",
+          "title": "اول یک قدم",
+          "titleFa": "اول یک قدم",
+          "image": "art/166-b-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "166-c-20261102-v1",
+          "title": "از یک کتاب شروع کن",
+          "titleFa": "از یک کتاب شروع کن",
+          "image": "art/166-c-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "166-d-20261102-v1",
+          "title": "با همان نتِ اول",
+          "titleFa": "با همان نتِ اول",
+          "image": "art/166-d-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "english": "If you think you saw a mouse, you did. And if there is one, there are more.",
+      "persian": "اگه فکر می‌کنی موش دیدی، دیدی. و اگه یکی هست، بیشتر هم هست.",
+      "ideas": [
+        {
+          "id": "167-a-20261102-v1",
+          "title": "مهمانی پشت کابینت",
+          "titleFa": "مهمانی پشت کابینت",
+          "image": "art/167-a-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "167-b-20261102-v1",
+          "title": "صفِ کوچکِ نان",
+          "titleFa": "صفِ کوچکِ نان",
+          "image": "art/167-b-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "167-c-20261102-v1",
+          "title": "ردِ خرده‌نان",
+          "titleFa": "ردِ خرده‌نان",
+          "image": "art/167-c-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "167-d-20261102-v1",
+          "title": "چراغ را که روشن کنی",
+          "titleFa": "چراغ را که روشن کنی",
+          "image": "art/167-d-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        }
+      ]
+    },
+    {
+      "id": 168,
+      "english": "Don’t worry how or where you begin. As long as you keep moving, your success will arrive far from where you start.",
+      "persian": "نگران این نباش که از کجا و چطور شروع می‌کنی. تا وقتی حرکت کنی، موفقیتت خیلی دورتر از نقطه‌ی شروع از راه می‌رسه.",
+      "ideas": [
+        {
+          "id": "168-a-20261102-v1",
+          "title": "شروع کوچک، راه بلند",
+          "titleFa": "شروع کوچک، راه بلند",
+          "image": "art/168-a-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "168-b-20261102-v1",
+          "title": "از کاسهٔ کج تا کارگاه",
+          "titleFa": "از کاسهٔ کج تا کارگاه",
+          "image": "art/168-b-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "168-c-20261102-v1",
+          "title": "قایق از همین ساحل راه می‌افتد",
+          "titleFa": "قایق از همین ساحل راه می‌افتد",
+          "image": "art/168-c-20261102-v1.png",
+          "version": 1,
+          "parentIdeaId": null,
+          "revisionRequestId": null,
+          "batchRequestId": null
+        },
+        {
+          "id": "168-d-20261102-v1",
+          "title": "از گلدان تا باغچه",
+          "titleFa": "از گلدان تا باغچه",
+          "image": "art/168-d-20261102-v1.png",
           "version": 1,
           "parentIdeaId": null,
           "revisionRequestId": null,

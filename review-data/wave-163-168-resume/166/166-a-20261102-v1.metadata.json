@@ -1,0 +1,60 @@
+{
+  "id": "166-a-20261102-v1",
+  "sentenceId": 166,
+  "version": 1,
+  "titleFa": "یک سلام، بعد یک فکر تازه",
+  "summaryFa": "آدمک منتظرِ اجتماعی‌شدن نمی‌ماند؛ یک کمک کوچک، باورش را تغییر می‌دهد.",
+  "storyFa": "بنفش اول فکر می‌کند نمی‌تواند با کسی ارتباط بگیرد. بعد برای بردن یک جعبه کمک می‌کند و گفت‌وگویی ساده شکل می‌گیرد.",
+  "meaningFa": "لازم نیست پیش از عمل، همهٔ باورها عوض شوند؛ یک رفتار کوچک می‌تواند تجربه و فکر تازه بسازد.",
+  "fullGenerationPromptEnglish": "Use case: illustration-story. One finished SQUARE watercolor narrative illustration for an adult Persian advice book, understood quickly by a twelve-year-old. Study the attached ORIGINAL BOOK REFERENCES, not our previous generated candidates. Image1 (30) is the PRIMARY PAINT TECHNIQUE reference; Image2 (131) is the adult character/eye reference. Copy their actual hand-painted language: medium broad translucent colored washes within the heads, torsos AND limbs, uneven natural pigment overlap, a few soft pools at edges, visible luminous paper through paint. Controlled handmade outlines in a DARKER SHADE OF EACH LOCAL COLOR, not thick black ink. Light areas stay pale local color with only restrained organic paper highlights, no sloppy white scratches. Moderately saturated, warm harmonious colors. Soft painted background shapes, no crisp detailed gravel/leaves, glossy gradients, plastic, digital 3D, marker, colored pencil, uniform crystalline/mosaic grain or texture filter. Neither washed-out muddy beige nor neon. Match reference30's subtle layered shading and clean silhouettes; match131's simple dark oval eyes and tiny internal white glints, NEVER white sclera or giant anime eyes. Very faint diffuse cheek warmth, not stamped colored circles.\nAll figures are symbolic ADULTS with true CIRCULAR heads (equal height/width, no oval chin), no nose, ears, hair or neck; a small darker local-color crescent separates head from shoulders. Medium adult proportions, neither chubby/chibi nor stick-thin. Smooth neutral torsos/pelvis and medium arms; no musculature, bust, pinched waist, prominent hips or buttocks. A female figure may have just TWO fine upper-outer lashes on the SAME dark oval eyes, never changed eye structure. No clothing or shoes or gender accessories unless story explicitly requires an apron, none requested here. Full bodies/feet and all necessary objects inside generous clean white margins. Every fully visible open hand has exactly THREE fingers plus ONE thumb; natural grips may occlude digits. Coherent furniture/body overlap and correct gaze/contact. Keep same character color, head diameter and body scale across panels. Minimal inhabited setting with only story-serving details. Prefer softly irregular rectangular watercolor edges fading into white like references30/70, not a heavy ink border. If multiple panels: airy white gutters, top-to-bottom order for stacked panels, RIGHT-to-LEFT order for side-by-side. All in-art writing must be the specified short PERSIAN ONLY, naturally connected RTL. No English, numerals, watermark, labels or unrequested captions. Do not copy reference scenes, words, apron, moustache or extra characters. Depict the following particular story clearly, with gentle human wit, not merely a decorative illustration of the quotation.\n\nAdvice being illustrated (do NOT print this English): It is much easier to change how you think by changing your behavior than it is to change your behavior by changing how you think. Act out the change you seek.\n\nPARTICULAR STORY:\nTHREE equally sized horizontal panels stacked within SQUARE canvas, spare background so full bodies readable. Same VIOLET adult, same head/body scale. TOP: violet alone beside garden gate sees GREEN neighbor carrying one moderately heavy cardboard box, thinks «من اجتماعی نیستم...» Arms relaxed, no dark depression symbolism. MIDDLE: violet actually steps forward and holds ONE side of the same box while green holds other side, both hands physically supporting real box at comfortable waist height, says «کمک می‌خوای؟» BOTTOM: box safely on floor, violet and green share a friendly small smile and conversation, violet thinks «شروعش سخت نبود!» No handshake/finger confusion, full feet; violet posture gently more open, same neutral body. Action visibly comes before new confidence. No magical personality transformation or extra characters/labels.\nKeep the visual cause/effect and the exact specified Persian clear; use only a few story-serving props. Make it look painted by the SAME illustrator as references30 and131, not a rendered imitation with a grain overlay.\nANATOMY PRIORITY FROM OWNER: Absolutely NO visible buttock/bottom bulge, hip flare, breast shape, narrow waist or S-shaped feminine silhouette. Every adult, including figures with eyelashes, has the SAME straight-sided medium-width neutral torso and pelvis. Carry the side contour smoothly straight from ribs through hips to legs, no separate rear bump even when bending or sitting. Eyelashes alone indicate female identity; never gendered anatomy. This overrides any anatomical ambiguity in a reference.\n\nCRITICAL SILHOUETTE CONTROL: All figures have straight neutral torso/pelvis, no bottom/buttock bulge, hip flare, waist indent or breast. Prefer STANDING FRONT or mild FRONT three-quarter view. If sitting is essential, use FRONT view with pelvis naturally hidden by a table, and legs visible below; NEVER a side/rear seated view outlining buttocks. No kneeling or squatting. Same body for figures with or without fine eyelashes. True circular heads, small dark oval eyes/internal glints, NO white sclera. Moderate adult limbs. Exactly 3 fingers and 1 thumb on fully visible hands.\n",
+  "fullGenerationPromptEnglishPath": "review-data/wave-163-168-resume/166/166-a-20261102-v1.full-prompt.txt",
+  "fullGenerationPromptEnglishHash": "3280c525687a570c438c844bffdf74d955dc1370bb3217a1fd2ea6909d3d691b",
+  "references": [
+    "references/30.jpg",
+    "references/131.jpg"
+  ],
+  "preflight": {
+    "coreMeaningChecked": true,
+    "selfContainedVisualStory": true,
+    "unrequestedMedicalPromise": false,
+    "readabilityTarget": "12-year-old; short Persian support only"
+  },
+  "outputPath": "book-review/dist/art/166-a-20261102-v1.png",
+  "imageHash": "7023225c072751a74bd8248ad9090af439741bbc9b7590fe94cd59463ea00be3",
+  "sha256": "7023225c072751a74bd8248ad9090af439741bbc9b7590fe94cd59463ea00be3",
+  "width": 1254,
+  "height": 1254,
+  "actualExecutedPromptPath": "review-data/wave-163-168-resume/166/166-a-20261102-v1.full-prompt.txt",
+  "tool": "Built-in image_gen",
+  "sourceOutputFileName": "exec-69d499eb-33cd-4a0a-96cb-5275abe0c34a.png",
+  "styleReferenceFiles": [
+    {
+      "path": "review-data/wave-163-168-resume/references/30.jpg",
+      "sha256": "a9339e9c4db1bd2447bc9fb564d76d21a2f0b531c7947ac61064bdbbc048c288",
+      "originalPath": "Images/30.jpg"
+    },
+    {
+      "path": "review-data/wave-163-168-resume/references/131.jpg",
+      "sha256": "2d41fc7f2bd28e24725fd78830ff251e98a4e92cc1b2de422f0edc8bccca3393",
+      "originalPath": "Images/131.jpg"
+    }
+  ],
+  "qa": {
+    "id": "166-a-20261102-v1",
+    "imageHash": "7023225c072751a74bd8248ad9090af439741bbc9b7590fe94cd59463ea00be3",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-12-25T06:52:57.178735+00:00",
+    "observationsFa": "تردید بنفش، کمک واقعی به حمل جعبه و سپس تجربهٔ فکر تازه به‌ترتیب روشن‌اند. بدن‌ها خنثی، هر دو دست روی جعبه در قاب میانی و دست‌های باز چهاررقمی در آخر دیده شدند.",
+    "ownerApprovalRequired": true
+  },
+  "rootVisualReview": {
+    "id": "166-a-20261102-v1",
+    "imageHash": "7023225c072751a74bd8248ad9090af439741bbc9b7590fe94cd59463ea00be3",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-12-25T06:52:57.178735+00:00",
+    "observationsFa": "تردید بنفش، کمک واقعی به حمل جعبه و سپس تجربهٔ فکر تازه به‌ترتیب روشن‌اند. بدن‌ها خنثی، هر دو دست روی جعبه در قاب میانی و دست‌های باز چهاررقمی در آخر دیده شدند.",
+    "ownerApprovalRequired": true
+  }
+}

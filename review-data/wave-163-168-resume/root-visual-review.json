@@ -1,0 +1,220 @@
+{
+  "items": [
+    {
+      "id": "163-a-20261102-v1",
+      "imageHash": "0ce0dba9e51374fde41224bbbc9f611e4d1032cb826bcf0db8d3a87ad6c6efb3",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-11-03T03:20:27.860141+00:00",
+      "observationsFa": "خیالِ توجه دیگران در بالا و فکرهای شخصی واقعی در پایین روشن‌اند؛ دیگران به زرد نگاه نمی‌کنند. آبرنگ، بدن خنثی، نوشته و حباب‌ها دیده شدند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "163-b-20261102-v1",
+      "imageHash": "81c24810a15956d76c78b11237c85410e4c9ca805d0345826b7afed3775c1dd6",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-24T22:16:00.129117+00:00",
+      "observationsFa": "شخصیت صورتی ایستاده با تنه و لگن خنثی و صاف است؛ دیگران درگیر کار و فکر خود هستند. قطره قهوه روی نعلبکی و نوشته فارسی خواناست. دست‌های گرفتن ابزار طبیعی پوشیده‌اند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "163-c-20261102-v1",
+      "imageHash": "7d13c8a916b788a81481235d861fb44be4a1b8c1c627650a6cae9fbcda22f6bb",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-24T22:16:00.286187+00:00",
+      "observationsFa": "شخصیت اصلی بنفش ایستاده و بدون برجستگی لگن است. دفتر گل، فکر نان و اتوبوس و آبیاری نشان می‌دهند دیگران به خود مشغول‌اند. نوشته خوانا و فارسی است؛ علامت نقل‌قول پایانی اضافی تأثیری بر خواندن جمله ندارد.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "163-d-20261102-v1",
+      "imageHash": "4ba1a1eabb02145d14f5ed4052024ae6b79ee23451ab88f5f0eb9db0e9193cdd",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-24T22:16:00.431575+00:00",
+      "observationsFa": "سه خانه و فکرهای شخصی متفاوت دیده شدند؛ نگرانی سبز و فکر نان و گل دیگران روشن‌اند. بدن‌ها خنثی، چشم‌ها بدون سفیدی و متن‌ها فارسی‌اند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "164-a-20261102-v1",
+      "imageHash": "12d918b6f4b4c587cae1368bc351f7bd7f790b61378df6b56bbae2e669970f0f",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-24T22:19:57.318369+00:00",
+      "observationsFa": "نوشتن در دفتر و خاطرهٔ چایِ دوست روشن است؛ متن فارسی درست، دست گرفتن مداد طبیعی و بدن پشت میز بدون برجستگی لگن است. رنگ آبرنگی درون بدن و زمینه دیده شد.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "164-b-20261102-v1",
+      "imageHash": "6d693fded93d9141134d6fd98db7f9f120f63ecdbf41b4d1b53ae14aa2de7854",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T06:39:28.883852+00:00",
+      "observationsFa": "دو قاب یادداشت شکرگزاری در همان روز بارانی، بدون تغییر جادویی محیط دیده شد؛ حالت آرام‌تر و متن فارسی کمک همسایه روشن است. بدن پشت میز خنثی است.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "164-c-20261102-v1",
+      "imageHash": "cf795cc012800d9ea7c2de44d7cb1e89223c126b252244cad230fcd7eaaad5be",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T06:39:29.037705+00:00",
+      "observationsFa": "نوشتن برگه، شیشهٔ یادداشت‌ها، نان واقعی و یادداشت‌های تصویری ارتباط شکرگزاری روزمره را روشن می‌کنند. بدن و پاها خنثی و میز پیوسته‌اند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "164-d-20261102-v1",
+      "imageHash": "92a64b07bee11e591a1a89d63ce01fd36211930c9aa080f75cf611f73405a9b9",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T06:39:29.204567+00:00",
+      "observationsFa": "تقویم امروز و دو برگهٔ قبلی با چای و گل، عادت روزانه را می‌رسانند؛ صورتی پشت میز و بدون لگن نمایان است. متن فارسی و رنگ لایه‌ای بررسی شد.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "165-a-20261102-v1",
+      "imageHash": "de6c357c6a67293d6316d98cc84d090303a318ea8fd4f0fccbc47082c83ee002",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T06:52:56.497637+00:00",
+      "observationsFa": "صف و ورود بی‌نوبت و تأمل در آینه روشن‌اند. حباب فکر قاب پایین اصلاح شد و با نقطه‌ها به آدمک نارنجی وصل است. بدن‌ها خنثی و رنگ لایه‌ای حفظ شده‌اند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "165-b-20261102-v1",
+      "imageHash": "9196d1e4b9b346a50647d6fa546f214a58010a998ee3cb2ff8be1e8c8e065ac6",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T06:52:56.657033+00:00",
+      "observationsFa": "عینک لکه‌دار، تمیزکردن آن و مهربان‌بودن دیگران در هر دو قاب، سهم نگاه خود را روشن می‌کند. چشم‌ها بدون سفیدی، بدن‌ها روبه‌رو و خنثی‌اند؛ قاب نمای نزدیک است.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "165-c-20261102-v1",
+      "imageHash": "9defb6c39d3707aff0f334107faa2aaea26ca64c703436b15871710620e16e7c",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T06:52:56.823046+00:00",
+      "observationsFa": "پس‌کشیدن از کاکتوس و متوجه‌شدن بار خود در پایین روشن‌اند؛ بازتاب ناسازگار حذف شد و شیشه ساده است. دست‌های گرفتن کوله طبیعی پوشیده و بدن‌ها خنثی‌اند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "165-d-20261102-v1",
+      "imageHash": "d3ebcb9e0455db239d5506824d38cec9eeb1d5116b172bd447100265b16e6db9",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T06:52:56.990593+00:00",
+      "observationsFa": "دو نیمهٔ توصیه، نادیده‌گرفتن یک برخورد و سپس دیدن لحن خشمگین خود در آینه، خواناست. آینه با ژستِ اشارهٔ آبی سازگار است؛ متن و دست باز چهاررقمی دیده شدند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "166-a-20261102-v1",
+      "imageHash": "7023225c072751a74bd8248ad9090af439741bbc9b7590fe94cd59463ea00be3",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T06:52:57.178735+00:00",
+      "observationsFa": "تردید بنفش، کمک واقعی به حمل جعبه و سپس تجربهٔ فکر تازه به‌ترتیب روشن‌اند. بدن‌ها خنثی، هر دو دست روی جعبه در قاب میانی و دست‌های باز چهاررقمی در آخر دیده شدند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "166-b-20261102-v1",
+      "imageHash": "1b9a76f85ca2c8749aeff671dff13e27c2179815322f37e17b3c7756be91aed0",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T06:53:34.838775+00:00",
+      "observationsFa": "نشستنِ مردد، برداشتن قدم تا درخت و سپس ادامه‌دادن پیاده‌روی واضح‌اند؛ باور تازه پس از عمل می‌آید. شخصیت سبز همان رنگ و بدن خنثی را دارد؛ متن‌ها فارسی و خوانا هستند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "166-c-20261102-v1",
+      "imageHash": "9d59393760fa6c370b033fad2a7bd33de3949336da92b53d71ca5de2fb5d4218",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T06:53:35.001035+00:00",
+      "observationsFa": "پنج کتاب، جابه‌جایی واقعی اولین کتاب و قفسهٔ مرتب در آخر بررسی شد؛ کنش قبل از تغییر باور است. تعداد کتاب‌ها و رنگ‌ها پیوسته‌اند؛ بدن پشت میز یا نیم‌تنه خنثی است.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "166-d-20261102-v1",
+      "imageHash": "27ba5def3e392d57ddc84530032202e3d71397461554a0cc9b8192268783d844",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T06:59:43.023476+00:00",
+      "observationsFa": "پس از اصلاح، هر سه ژست ایستاده با بدن صاف و بدون پشتِ نشسته‌اند. تماس یک انگشت با کلید و تمرین دو دست در پایان روشن است؛ متن‌های فارسی و پاها و ساز کامل‌اند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "167-a-20261102-v1",
+      "imageHash": "de4a07d54ee5cd72588fb51913756ba2515e4388f08d6c5719ef38e01b76456e",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T06:59:43.197530+00:00",
+      "observationsFa": "یک موش پیشاهنگ و چهار موش پنهان در برش کابینت دیده شدند؛ معنی حضور بقیه سریع روشن است. متن فارسی، دست باز چهاررقمی و بدن خنثی بررسی شدند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "167-b-20261102-v1",
+      "imageHash": "69c865277f2c9d3bf4660f9db5eca1b88eb78c9087a0cc90c5d2bec571dc851f",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T06:59:43.384717+00:00",
+      "observationsFa": "موشِ در نور و سه همراه پنهان کنار کیسه دیده می‌شوند؛ صحنه طنز ملایم و بدون خشونت است. آدمک خنثی، پاها و جهت چراغ و متن خوانا هستند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "167-c-20261102-v1",
+      "imageHash": "265143cd3cdb3bfd5b5c91e32db94d1b75252743b1de5a96e13844931308a866",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T06:59:43.545125+00:00",
+      "observationsFa": "رد خرده‌نان و موشِ در حال پنهان‌شدن، سپس درِ باز و سه موش، روایت روشن دارند. دست اشاره و گرفتن چراغ طبیعی است؛ متن فارسی و هندسهٔ کلی کابینت خواناست.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "167-d-20261102-v1",
+      "imageHash": "b2a6afa9d6b276638f66699f8ad5d613431ebd602438db9976849403a9a1fbab",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T06:59:43.729909+00:00",
+      "observationsFa": "نور کم با یک موش و دو دم، سپس روشن‌شدن چراغ و آشکارشدن سه موش کنار همان نان واضح است؛ بدن خنثی و دست روی کلید و متن فارسی بررسی شدند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "168-a-20261102-v1",
+      "imageHash": "bc6a29f56c5a0af8be5e746ed489ee557173b756a616c9bb36d38f8bba29823a",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T07:02:41.137076+00:00",
+      "observationsFa": "جهت حرکت اصلاح شد: فیروزه‌ای رو به راست و دور از خانهٔ آغاز، از پل عبور کرده است. مسیر پیوسته و خانهٔ کوچک در دوردست و دست باز چهاررقمی و بدن خنثی دیده شدند.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "168-b-20261102-v1",
+      "imageHash": "50c2a7262e1bec08be2e74258e26875b86e76e3496dbb2549cd11fd271c3f120",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T07:02:41.304980+00:00",
+      "observationsFa": "کاسهٔ کج اول، ادامهٔ تمرین و سه ظرف خوب در پایان، حفظ نمونهٔ اول را نشان می‌دهند. دست‌های شکل‌دادن طبیعی و دست‌های باز آخر چهاررقمی‌اند؛ بدن پشت میز خنثی است.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "168-c-20261102-v1",
+      "imageHash": "dbe9a98e8755b2944cf617f7c7eec557260b19db0d974251942b9a91927a8c1f",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T07:02:41.498426+00:00",
+      "observationsFa": "قایق و دو پاروی واقعی و دو تکیه‌گاه و گرفتن دسته‌ها coherent هستند؛ اسکلهٔ آغاز در پایین دور شده و مقصد روشن آشکار است. بدن زرد روبه‌رو و لگن با قایق طبیعی پوشیده است.",
+      "ownerApprovalRequired": true
+    },
+    {
+      "id": "168-d-20261102-v1",
+      "imageHash": "7bb481f2c5870ec09fcf5a9c11739db41fe8821bc92708f14003db33c3c118e2",
+      "status": "passed",
+      "visualInspectionPerformed": true,
+      "reviewedAt": "2026-12-25T07:02:41.660402+00:00",
+      "observationsFa": "شروع در گلدان، انتقال نهال و رسیدگی تا باغچه، حرکتِ پیوسته را ملموس می‌کنند. صورتی با بدن خنثی و بدون برآمدگی باسن است؛ دست گرفتن نهال و آب‌پاش طبیعی پوشیده است و متن فارسی خواناست.",
+      "ownerApprovalRequired": true
+    }
+  ]
+}

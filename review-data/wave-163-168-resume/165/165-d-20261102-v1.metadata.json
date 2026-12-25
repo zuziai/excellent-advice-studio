@@ -1,0 +1,60 @@
+{
+  "id": "165-d-20261102-v1",
+  "sentenceId": 165,
+  "version": 1,
+  "titleFa": "یک نفر یا همه؟",
+  "summaryFa": "تفاوتِ یک برخورد بد با الگویی که همه‌جا همراه ماست، نیاز به مکث دارد.",
+  "storyFa": "در قاب بالا، آبی از کنار یک آدمک بدخلق می‌گذرد و درگیر نمی‌شود. در قاب پایین، پس از گلایه از همه، تصویرِ اخمو و فریادزن خودش را در آینه می‌بیند.",
+  "meaningFa": "یک بدرفتاری را می‌توان نادیده گرفت؛ تکرار همیشگی آن، فرصتی برای بررسی رفتار و لحن خودمان است.",
+  "fullGenerationPromptEnglish": "Use case: illustration-story. One finished SQUARE watercolor narrative illustration for an adult Persian advice book, understood quickly by a twelve-year-old. Study the attached ORIGINAL BOOK REFERENCES, not our previous generated candidates. Image1 (30) is the PRIMARY PAINT TECHNIQUE reference; Image2 (131) is the adult character/eye reference. Copy their actual hand-painted language: medium broad translucent colored washes within the heads, torsos AND limbs, uneven natural pigment overlap, a few soft pools at edges, visible luminous paper through paint. Controlled handmade outlines in a DARKER SHADE OF EACH LOCAL COLOR, not thick black ink. Light areas stay pale local color with only restrained organic paper highlights, no sloppy white scratches. Moderately saturated, warm harmonious colors. Soft painted background shapes, no crisp detailed gravel/leaves, glossy gradients, plastic, digital 3D, marker, colored pencil, uniform crystalline/mosaic grain or texture filter. Neither washed-out muddy beige nor neon. Match reference30's subtle layered shading and clean silhouettes; match131's simple dark oval eyes and tiny internal white glints, NEVER white sclera or giant anime eyes. Very faint diffuse cheek warmth, not stamped colored circles.\nAll figures are symbolic ADULTS with true CIRCULAR heads (equal height/width, no oval chin), no nose, ears, hair or neck; a small darker local-color crescent separates head from shoulders. Medium adult proportions, neither chubby/chibi nor stick-thin. Smooth neutral torsos/pelvis and medium arms; no musculature, bust, pinched waist, prominent hips or buttocks. A female figure may have just TWO fine upper-outer lashes on the SAME dark oval eyes, never changed eye structure. No clothing or shoes or gender accessories unless story explicitly requires an apron, none requested here. Full bodies/feet and all necessary objects inside generous clean white margins. Every fully visible open hand has exactly THREE fingers plus ONE thumb; natural grips may occlude digits. Coherent furniture/body overlap and correct gaze/contact. Keep same character color, head diameter and body scale across panels. Minimal inhabited setting with only story-serving details. Prefer softly irregular rectangular watercolor edges fading into white like references30/70, not a heavy ink border. If multiple panels: airy white gutters, top-to-bottom order for stacked panels, RIGHT-to-LEFT order for side-by-side. All in-art writing must be the specified short PERSIAN ONLY, naturally connected RTL. No English, numerals, watermark, labels or unrequested captions. Do not copy reference scenes, words, apron, moustache or extra characters. Depict the following particular story clearly, with gentle human wit, not merely a decorative illustration of the quotation.\n\nAdvice being illustrated (do NOT print this English): If you meet a jerk, ignore them. If you meet jerks everywhere every day, look deeper into yourself.\n\nPARTICULAR STORY:\nTWO stacked scenes contrasting both halves of advice. TOP: on pavement one grouchy RED adult waves dismissively at BLUE adult; blue calmly continues walking past, shoulders relaxed, thought exactly «بی‌خیالش.» No insult text, no fight. BOTTOM later in a small public lobby: SAME BLUE now frowns and loudly complains to two calm orange/pink adults, speech bubble «چرا همه بدرفتارن؟» A tall ordinary mirror immediately beside blue clearly reflects BLUE's OWN angry eyebrows, open complaining mouth and pointing posture. Blue's gaze has just turned toward own reflection in recognition; a smaller thought bubble «لحن خودم چی؟» Mirror does not show red or an invented monster. No extreme frightening faces. Medium adult neutral shapes, pink only fine lashes. Physical self-observation after repeated blaming, readable immediately.\nKeep the visual cause/effect and the exact specified Persian clear; use only a few story-serving props. Make it look painted by the SAME illustrator as references30 and131, not a rendered imitation with a grain overlay.\nANATOMY PRIORITY FROM OWNER: Absolutely NO visible buttock/bottom bulge, hip flare, breast shape, narrow waist or S-shaped feminine silhouette. Every adult, including figures with eyelashes, has the SAME straight-sided medium-width neutral torso and pelvis. Carry the side contour smoothly straight from ribs through hips to legs, no separate rear bump even when bending or sitting. Eyelashes alone indicate female identity; never gendered anatomy. This overrides any anatomical ambiguity in a reference.\n\nCRITICAL SILHOUETTE CONTROL: All figures have straight neutral torso/pelvis, no bottom/buttock bulge, hip flare, waist indent or breast. Prefer STANDING FRONT or mild FRONT three-quarter view. If sitting is essential, use FRONT view with pelvis naturally hidden by a table, and legs visible below; NEVER a side/rear seated view outlining buttocks. No kneeling or squatting. Same body for figures with or without fine eyelashes. True circular heads, small dark oval eyes/internal glints, NO white sclera. Moderate adult limbs. Exactly 3 fingers and 1 thumb on fully visible hands.\n",
+  "fullGenerationPromptEnglishPath": "review-data/wave-163-168-resume/165/165-d-20261102-v1.full-prompt.txt",
+  "fullGenerationPromptEnglishHash": "29e498e4f5a22fa8a6c564e200f1de2320f20c91d01d1b020e9b2b405fbae397",
+  "references": [
+    "references/30.jpg",
+    "references/131.jpg"
+  ],
+  "preflight": {
+    "coreMeaningChecked": true,
+    "selfContainedVisualStory": true,
+    "unrequestedMedicalPromise": false,
+    "readabilityTarget": "12-year-old; short Persian support only"
+  },
+  "outputPath": "book-review/dist/art/165-d-20261102-v1.png",
+  "imageHash": "d3ebcb9e0455db239d5506824d38cec9eeb1d5116b172bd447100265b16e6db9",
+  "sha256": "d3ebcb9e0455db239d5506824d38cec9eeb1d5116b172bd447100265b16e6db9",
+  "width": 1254,
+  "height": 1254,
+  "actualExecutedPromptPath": "review-data/wave-163-168-resume/165/165-d-20261102-v1.full-prompt.txt",
+  "tool": "Built-in image_gen",
+  "sourceOutputFileName": "exec-d41c1219-0aac-4d5b-b36a-8f05b35402b9.png",
+  "styleReferenceFiles": [
+    {
+      "path": "review-data/wave-163-168-resume/references/30.jpg",
+      "sha256": "a9339e9c4db1bd2447bc9fb564d76d21a2f0b531c7947ac61064bdbbc048c288",
+      "originalPath": "Images/30.jpg"
+    },
+    {
+      "path": "review-data/wave-163-168-resume/references/131.jpg",
+      "sha256": "2d41fc7f2bd28e24725fd78830ff251e98a4e92cc1b2de422f0edc8bccca3393",
+      "originalPath": "Images/131.jpg"
+    }
+  ],
+  "qa": {
+    "id": "165-d-20261102-v1",
+    "imageHash": "d3ebcb9e0455db239d5506824d38cec9eeb1d5116b172bd447100265b16e6db9",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-12-25T06:52:56.990593+00:00",
+    "observationsFa": "دو نیمهٔ توصیه، نادیده‌گرفتن یک برخورد و سپس دیدن لحن خشمگین خود در آینه، خواناست. آینه با ژستِ اشارهٔ آبی سازگار است؛ متن و دست باز چهاررقمی دیده شدند.",
+    "ownerApprovalRequired": true
+  },
+  "rootVisualReview": {
+    "id": "165-d-20261102-v1",
+    "imageHash": "d3ebcb9e0455db239d5506824d38cec9eeb1d5116b172bd447100265b16e6db9",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-12-25T06:52:56.990593+00:00",
+    "observationsFa": "دو نیمهٔ توصیه، نادیده‌گرفتن یک برخورد و سپس دیدن لحن خشمگین خود در آینه، خواناست. آینه با ژستِ اشارهٔ آبی سازگار است؛ متن و دست باز چهاررقمی دیده شدند.",
+    "ownerApprovalRequired": true
+  }
+}

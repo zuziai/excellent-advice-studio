@@ -1,0 +1,68 @@
+{
+  "id": "162-c-v2",
+  "sentenceId": 162,
+  "version": 2,
+  "titleFa": "قطعهٔ گمشده",
+  "summaryFa": "جای خالی پازل به بالش شباهت دارد؛ پاسخِ نیاز نامعلوم، خواب است.",
+  "storyFa": "در همان اتاق با میز و تخت و پنجرهٔ ثابت، آدمک صورتی خسته و کلافه کنار پازلِ ناقص ایستاده است. در قاب پایین، همان آدمک در تخت خوابیده و قطعهٔ بالش در همان پازل قرار گرفته است.",
+  "meaningFa": "خواب می‌تواند همان نیاز گمشده‌ای باشد که اسمش را پیدا نمی‌کنیم.",
+  "fullGenerationPromptEnglish": "One complete square, TWO HORIZONTAL PANELS STACKED with thin white gutter. This is a fixed-camera architectural storyboard: the SAME ROOM BACKGROUND repeated in exact vertical alignment, same camera, same zoom and every piece of furniture in the SAME PLACE in both panels. References are book30 (watercolor paint/anatomy) and book131 (eye/lash design), STYLE ONLY, no reference words/scenes copied.\nUse a SIMPLE nearly FRONTAL bedroom view to remove perspective ambiguity. Each panel has identical normalized positions: window on left rear wall x5%-30%, y5%-38%; uncut rectangular low puzzle table x32%-65%, y62%-95%; whole bed on right x76%-96%, y28%-96%, headboard at x76%-96%, y18%-39%, bed oriented front-to-back toward viewer; small nightstand x65%-75%, y50%-72%, with lamp above it and a small plant. One small moon at the same spot in window. Every static feature in bottom must align vertically with top. NO furniture moves to occupy the empty space when character leaves it. No table shift, bed shift, zoom or new camera. Whole tabletop FOUR straight continuous edges and corners, four attached legs, no missing corner or foot-shaped cutout. Leave clear standing floor x8%-28%. A simple six-piece jigsaw on table depicts this same bed, missing one cream pillow-shaped piece in upper, complete in lower.\nUPPER: a medium adult PINK neutral figure stands front facing at LEFT in clear floor strip, wholly outside table. Round circular head, small dark half-lidded eyes with tiny glints inside and only two fine upper-outer lashes, NO white sclera. Darker pink/lilac soft UNDER-EYE HOLLOWS, weary frowning brows, tense downturned mouth: sleep-deprived, frazzled, not just mildly sad. One hand at chin, other down, only TWO arms/hands. Bubble exactly «چی کمه؟». One loose pillow-picture puzzle piece lies flat on bed cover below real pillow. No other loose pieces.\nLOWER: duplicate all upper background/furniture geometry in identical positions. Same character is now sleeping head on the SAME actual pillow at RIGHT, closed eyes, blanket covers body. The standing floor strip at LEFT is now EMPTY, but window/table must not fill it or move. Pillow puzzle piece has filled the one table puzzle gap and is absent from bed. No lower writing. Only the person pose and puzzle-piece position change.\nModerate authentic HAND-PAINTED WATERCOLOR precisely like book30: broad irregular overlapping translucent washes visibly in pink face/body/arms/legs, luminous paper, restrained soft pooling, hand-drawn thin dark local-color outlines, no black ink, flat vector, glossy 3D, uniform mosaic/crystalline grain or colored pencil. Pink neutral straight torso/pelvis with no bust, pinched waist, hip/buttock bulge, muscles or clothes, medium adult limbs not thin sticks or chibi. Exactly three fingers plus one thumb on open hands, natural occlusion allowed. Entire feet and furniture inside clean irregular white watercolor margin. Only specified Persian bubble, no English, labels, numerals, arrows or technical guides.\n\nThe sole absent puzzle piece in the UPPER scene is specifically at the bed picture PILLOW, not its blanket. The LOWER same puzzle is complete with that cream pillow piece fitted; no other gap. Static room objects remain in the same positions, allowing only small natural hand-painted contour variation, not a shifted bed or table.\n",
+  "fullGenerationPromptEnglishPath": "review-data/wave-162-166-2026-11-02/162/162-c-v2.full-prompt.txt",
+  "fullGenerationPromptEnglishHash": "65bfc7cfbf16bd63f24e5e4d404ebc3fa8d3d8ffced7e2f7f82044e7919fc194",
+  "references": [
+    "references/30.jpg",
+    "references/131.jpg"
+  ],
+  "preflight": {
+    "coreMeaningChecked": true,
+    "selfContainedVisualStory": true,
+    "unrequestedMedicalPromise": false,
+    "readabilityTarget": "12-year-old; short Persian support only"
+  },
+  "outputPath": "book-review/dist/art/162-c-v2.png",
+  "imageHash": "2da0bc35713bc92fe5bcdac4d38f4cb8dd3e7f5814833b1434e6f297a0bba358",
+  "sha256": "2da0bc35713bc92fe5bcdac4d38f4cb8dd3e7f5814833b1434e6f297a0bba358",
+  "width": 1254,
+  "height": 1254,
+  "actualExecutedPromptPath": "review-data/wave-162-166-2026-11-02/162/162-c-20261102-v1.full-prompt.txt",
+  "tool": "Built-in image_gen",
+  "sourceOutputFileName": "exec-40df88c4-0224-44ca-ba75-e3b02fccc7b3.png",
+  "styleReferenceFiles": [
+    {
+      "path": "review-data/wave-162-166-2026-11-02/references/30.jpg",
+      "sha256": "a9339e9c4db1bd2447bc9fb564d76d21a2f0b531c7947ac61064bdbbc048c288",
+      "originalPath": "Images/30.jpg"
+    },
+    {
+      "path": "review-data/wave-162-166-2026-11-02/references/131.jpg",
+      "sha256": "2d41fc7f2bd28e24725fd78830ff251e98a4e92cc1b2de422f0edc8bccca3393",
+      "originalPath": "Images/131.jpg"
+    }
+  ],
+  "fullGenerationPromptRole": "Complete final image specification; original rebuild and targeted edit prompts separately retained.",
+  "executedPromptPaths": [
+    "review-data/wave-162-166-2026-11-02/162/162-c-20261102-v1.executed-generation.en.txt",
+    "review-data/wave-162-166-2026-11-02/162/162-c-20261102-v1.executed-generation.en.txt",
+    "review-data/wave-162-166-2026-11-02/162/162-c-20261102-v1.executed-hand-cleanup.en.txt",
+    "review-data/wave-162-166-2026-11-02/162/162-c-20261102-v1.executed-pose-edit.en.txt"
+  ],
+  "qa": {
+    "id": "162-c-v2",
+    "imageHash": "2da0bc35713bc92fe5bcdac4d38f4cb8dd3e7f5814833b1434e6f297a0bba358",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-12-24T22:19:40.325735+00:00",
+    "observationsFa": "تصویر کامل دیده شد. میزِ مستطیلی و چهارچوب تخت و پنجره و پاتختی در دو قاب هم‌راستا هستند و جابه‌جایی بزرگ قبلی رفع شده؛ گوشهٔ میز سالم و پای آدمک بیرون حجم میز است. چهرهٔ بالا پلک افتاده، تیرگی زیر چشم و دهان کلافه دارد؛ پایین خواب است. پازل بالا جای قطعهٔ بالش خالی و پایین کامل است. تفاوت ریز لبه‌های نقاشی ادعای تطابق پیکسلی ندارد. بدن خنثی و متن فارسی حفظ شده‌اند."
+  },
+  "rootVisualReview": {
+    "id": "162-c-v2",
+    "imageHash": "2da0bc35713bc92fe5bcdac4d38f4cb8dd3e7f5814833b1434e6f297a0bba358",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-12-24T22:19:40.325735+00:00",
+    "observationsFa": "تصویر کامل دیده شد. میزِ مستطیلی و چهارچوب تخت و پنجره و پاتختی در دو قاب هم‌راستا هستند و جابه‌جایی بزرگ قبلی رفع شده؛ گوشهٔ میز سالم و پای آدمک بیرون حجم میز است. چهرهٔ بالا پلک افتاده، تیرگی زیر چشم و دهان کلافه دارد؛ پایین خواب است. پازل بالا جای قطعهٔ بالش خالی و پایین کامل است. تفاوت ریز لبه‌های نقاشی ادعای تطابق پیکسلی ندارد. بدن خنثی و متن فارسی حفظ شده‌اند."
+  },
+  "parentIdeaId": "162-c-20261102-v1",
+  "revisionRequestId": "9152437e-a283-4751-8efa-2136a7f81410",
+  "revisionSummaryFa": "چیدمان دو قاب هم‌راستا بازسازی شد؛ گوشه‌های میز کامل، پا بیرون از میز، و چهرهٔ بالا با تیرگی زیر چشم و کلافگی طراحی شد. قطعهٔ بالش فقط در قاب پایین کامل می‌شود."
+}

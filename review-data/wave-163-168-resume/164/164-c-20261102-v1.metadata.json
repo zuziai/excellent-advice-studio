@@ -1,0 +1,60 @@
+{
+  "id": "164-c-20261102-v1",
+  "sentenceId": 164,
+  "version": 1,
+  "titleFa": "یک خوبی در هر برگه",
+  "summaryFa": "هر روز یک تشکرِ کوتاه؛ برگه‌های ساده، یادآور خوبی‌های واقعی می‌شوند.",
+  "storyFa": "آدمک زرد یک جملهٔ شکرگزاری روی کاغذ می‌نویسد و به شیشه‌ای با چند یادداشت قبلی اضافه می‌کند. دو یادداشت تصویری، نان گرم و یک دوست را نشان می‌دهند.",
+  "meaningFa": "تمرین روزانه با چیزی بسیار ساده شروع می‌شود: نوشتن و نگه‌داشتن یک خوبی.",
+  "fullGenerationPromptEnglish": "Use case: illustration-story. One finished SQUARE watercolor narrative illustration for an adult Persian advice book, understood quickly by a twelve-year-old. Study the attached ORIGINAL BOOK REFERENCES, not our previous generated candidates. Image1 (30) is the PRIMARY PAINT TECHNIQUE reference; Image2 (131) is the adult character/eye reference. Copy their actual hand-painted language: medium broad translucent colored washes within the heads, torsos AND limbs, uneven natural pigment overlap, a few soft pools at edges, visible luminous paper through paint. Controlled handmade outlines in a DARKER SHADE OF EACH LOCAL COLOR, not thick black ink. Light areas stay pale local color with only restrained organic paper highlights, no sloppy white scratches. Moderately saturated, warm harmonious colors. Soft painted background shapes, no crisp detailed gravel/leaves, glossy gradients, plastic, digital 3D, marker, colored pencil, uniform crystalline/mosaic grain or texture filter. Neither washed-out muddy beige nor neon. Match reference30's subtle layered shading and clean silhouettes; match131's simple dark oval eyes and tiny internal white glints, NEVER white sclera or giant anime eyes. Very faint diffuse cheek warmth, not stamped colored circles.\nAll figures are symbolic ADULTS with true CIRCULAR heads (equal height/width, no oval chin), no nose, ears, hair or neck; a small darker local-color crescent separates head from shoulders. Medium adult proportions, neither chubby/chibi nor stick-thin. Smooth neutral torsos/pelvis and medium arms; no musculature, bust, pinched waist, prominent hips or buttocks. A female figure may have just TWO fine upper-outer lashes on the SAME dark oval eyes, never changed eye structure. No clothing or shoes or gender accessories unless story explicitly requires an apron, none requested here. Full bodies/feet and all necessary objects inside generous clean white margins. Every fully visible open hand has exactly THREE fingers plus ONE thumb; natural grips may occlude digits. Coherent furniture/body overlap and correct gaze/contact. Keep same character color, head diameter and body scale across panels. Minimal inhabited setting with only story-serving details. Prefer softly irregular rectangular watercolor edges fading into white like references30/70, not a heavy ink border. If multiple panels: airy white gutters, top-to-bottom order for stacked panels, RIGHT-to-LEFT order for side-by-side. All in-art writing must be the specified short PERSIAN ONLY, naturally connected RTL. No English, numerals, watermark, labels or unrequested captions. Do not copy reference scenes, words, apron, moustache or extra characters. Depict the following particular story clearly, with gentle human wit, not merely a decorative illustration of the quotation.\n\nAdvice being illustrated (do NOT print this English): Writing down one thing you are grateful for each day is the cheapest possible therapy ever.\n\nPARTICULAR STORY:\nONE square gentle sunny evening scene. YELLOW adult seated at low wooden desk writing on ONE small paper slip exactly «برای نان گرم امروز». A plain recycled clear jar beside hand holds just FOUR folded previous notes, not money. Two prior unfolded notes lie on table with simple tiny watercolor drawings of a warm loaf and a friend offering a hand, NO text on those two. Writing action and jar of kept gratitude are legible; yellow smiles thoughtfully. A real modest loaf on plain plate in background relates the entry to ordinary life. No banknote shapes, currency, coins, magic rays, labels on jar, decorative hearts everywhere or clutter. Neutral adult full feet, three fingers plus thumb if visible, pencil grip natural.\nKeep the visual cause/effect and the exact specified Persian clear; use only a few story-serving props. Make it look painted by the SAME illustrator as references30 and131, not a rendered imitation with a grain overlay.\nANATOMY PRIORITY FROM OWNER: Absolutely NO visible buttock/bottom bulge, hip flare, breast shape, narrow waist or S-shaped feminine silhouette. Every adult, including figures with eyelashes, has the SAME straight-sided medium-width neutral torso and pelvis. Carry the side contour smoothly straight from ribs through hips to legs, no separate rear bump even when bending or sitting. Eyelashes alone indicate female identity; never gendered anatomy. This overrides any anatomical ambiguity in a reference.\n\nCRITICAL SILHOUETTE CONTROL: All figures have straight neutral torso/pelvis, no bottom/buttock bulge, hip flare, waist indent or breast. Prefer STANDING FRONT or mild FRONT three-quarter view. If sitting is essential, use FRONT view with pelvis naturally hidden by a table, and legs visible below; NEVER a side/rear seated view outlining buttocks. No kneeling or squatting. Same body for figures with or without fine eyelashes. True circular heads, small dark oval eyes/internal glints, NO white sclera. Moderate adult limbs. Exactly 3 fingers and 1 thumb on fully visible hands.\n",
+  "fullGenerationPromptEnglishPath": "review-data/wave-163-168-resume/164/164-c-20261102-v1.full-prompt.txt",
+  "fullGenerationPromptEnglishHash": "2d6d5d9bd5411016476f4dc87b8153a88daaf234586dbf5f4975393527a70049",
+  "references": [
+    "references/30.jpg",
+    "references/131.jpg"
+  ],
+  "preflight": {
+    "coreMeaningChecked": true,
+    "selfContainedVisualStory": true,
+    "unrequestedMedicalPromise": false,
+    "readabilityTarget": "12-year-old; short Persian support only"
+  },
+  "outputPath": "book-review/dist/art/164-c-20261102-v1.png",
+  "imageHash": "cf795cc012800d9ea7c2de44d7cb1e89223c126b252244cad230fcd7eaaad5be",
+  "sha256": "cf795cc012800d9ea7c2de44d7cb1e89223c126b252244cad230fcd7eaaad5be",
+  "width": 1254,
+  "height": 1254,
+  "actualExecutedPromptPath": "review-data/wave-163-168-resume/164/164-c-20261102-v1.full-prompt.txt",
+  "tool": "Built-in image_gen",
+  "sourceOutputFileName": "exec-f2ffc86c-a9bd-4462-a870-0c2f5af24fe0.png",
+  "styleReferenceFiles": [
+    {
+      "path": "review-data/wave-163-168-resume/references/30.jpg",
+      "sha256": "a9339e9c4db1bd2447bc9fb564d76d21a2f0b531c7947ac61064bdbbc048c288",
+      "originalPath": "Images/30.jpg"
+    },
+    {
+      "path": "review-data/wave-163-168-resume/references/131.jpg",
+      "sha256": "2d41fc7f2bd28e24725fd78830ff251e98a4e92cc1b2de422f0edc8bccca3393",
+      "originalPath": "Images/131.jpg"
+    }
+  ],
+  "qa": {
+    "id": "164-c-20261102-v1",
+    "imageHash": "cf795cc012800d9ea7c2de44d7cb1e89223c126b252244cad230fcd7eaaad5be",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-12-25T06:39:29.037705+00:00",
+    "observationsFa": "نوشتن برگه، شیشهٔ یادداشت‌ها، نان واقعی و یادداشت‌های تصویری ارتباط شکرگزاری روزمره را روشن می‌کنند. بدن و پاها خنثی و میز پیوسته‌اند.",
+    "ownerApprovalRequired": true
+  },
+  "rootVisualReview": {
+    "id": "164-c-20261102-v1",
+    "imageHash": "cf795cc012800d9ea7c2de44d7cb1e89223c126b252244cad230fcd7eaaad5be",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-12-25T06:39:29.037705+00:00",
+    "observationsFa": "نوشتن برگه، شیشهٔ یادداشت‌ها، نان واقعی و یادداشت‌های تصویری ارتباط شکرگزاری روزمره را روشن می‌کنند. بدن و پاها خنثی و میز پیوسته‌اند.",
+    "ownerApprovalRequired": true
+  }
+}

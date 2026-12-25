@@ -1,0 +1,54 @@
+{
+  "id": "168-b-20261102-v1",
+  "sentenceId": 168,
+  "version": 1,
+  "titleFa": "از کاسهٔ کج تا کارگاه",
+  "summaryFa": "اولین کاسه کامل نبود؛ ادامهٔ ساختن به کارگاهی پر از آثار رسیده است.",
+  "storyFa": "سه قاب: آدمک سبز اولین کاسهٔ کجش را می‌سازد؛ بعد تمرین می‌کند؛ در پایان در کارگاهی ساده چند ظرف خوب و همان کاسهٔ اول را نگه داشته است.",
+  "meaningFa": "آغازِ بی‌نقص شرط موفقیت نیست؛ ساختن و ادامه‌دادن، ما را از نقطهٔ شروع جلو می‌برد.",
+  "fullGenerationPromptEnglish": "Use case: illustration-story. One finished SQUARE watercolor narrative illustration for an adult Persian advice book, understood quickly by a twelve-year-old. Study the attached ORIGINAL BOOK REFERENCES, not our previous generated candidates. Image1 (30) is the PRIMARY PAINT TECHNIQUE reference; Image2 (131) is the adult character/eye reference. Copy their actual hand-painted language: medium broad translucent colored washes within the heads, torsos AND limbs, uneven natural pigment overlap, a few soft pools at edges, visible luminous paper through paint. Controlled handmade outlines in a DARKER SHADE OF EACH LOCAL COLOR, not thick black ink. Light areas stay pale local color with only restrained organic paper highlights, no sloppy white scratches. Moderately saturated, warm harmonious colors. Soft painted background shapes, no crisp detailed gravel/leaves, glossy gradients, plastic, digital 3D, marker, colored pencil, uniform crystalline/mosaic grain or texture filter. Neither washed-out muddy beige nor neon. Match reference30's subtle layered shading and clean silhouettes; match131's simple dark oval eyes and tiny internal white glints, NEVER white sclera or giant anime eyes. Very faint diffuse cheek warmth, not stamped colored circles.\nAll figures are symbolic ADULTS with true CIRCULAR heads (equal height/width, no oval chin), no nose, ears, hair or neck; a small darker local-color crescent separates head from shoulders. Medium adult proportions, neither chubby/chibi nor stick-thin. Smooth neutral torsos/pelvis and medium arms; no musculature, bust, pinched waist, prominent hips or buttocks. A female figure may have just TWO fine upper-outer lashes on the SAME dark oval eyes, never changed eye structure. No clothing or shoes or gender accessories unless story explicitly requires an apron, none requested here. Full bodies/feet and all necessary objects inside generous clean white margins. Every fully visible open hand has exactly THREE fingers plus ONE thumb; natural grips may occlude digits. Coherent furniture/body overlap and correct gaze/contact. Keep same character color, head diameter and body scale across panels. Minimal inhabited setting with only story-serving details. Prefer softly irregular rectangular watercolor edges fading into white like references30/70, not a heavy ink border. If multiple panels: airy white gutters, top-to-bottom order for stacked panels, RIGHT-to-LEFT order for side-by-side. All in-art writing must be the specified short PERSIAN ONLY, naturally connected RTL. No English, numerals, watermark, labels or unrequested captions. Do not copy reference scenes, words, apron, moustache or extra characters. Depict the following particular story clearly, with gentle human wit, not merely a decorative illustration of the quotation.\n\n\nAdvice meaning (DO NOT PRINT ENGLISH): Don’t worry how or where you begin. As long as you keep moving, your success will arrive far from where you start.\nSTORY:\nTHREE stacked scenes same green adult, simple pottery studio, adult stands FRONT behind waist-high table so pelvis is hidden naturally. TOP molds ONE small wobbly clay bowl by hand on flat wooden board, no pottery wheel mechanics, thought «شروعش که عالی نیست...» MIDDLE same adult shapes another bowl, first wobbly bowl safely on shelf and two practice bowls show progression, no instant magical change. BOTTOM same adult warmly shows three neatly handmade glazed bowls on table, original crooked bowl kept on high shelf with a small drawn heart symbol beside it, no labels/prices. Modest satisfied smile, thought «خوب شد ادامه دادم.» Same anatomy, no apron or clothing, no female hips. Warm meaningful imperfect beginning and patient continuation, no luxury factory or overnight success.\nCRITICAL SILHOUETTE CONTROL: All figures have straight neutral torso/pelvis, no bottom/buttock bulge, hip flare, waist indent or breast. Prefer STANDING FRONT or mild FRONT three-quarter view. If sitting is essential, use FRONT view with pelvis naturally hidden by a table, and legs visible below; NEVER a side/rear seated view outlining buttocks. No kneeling or squatting. Same body for figures with or without fine eyelashes. True circular heads, small dark oval eyes/internal glints, NO white sclera. Moderate adult limbs. Exactly 3 fingers and 1 thumb on fully visible hands.\n",
+  "fullGenerationPromptEnglishPath": "review-data/wave-163-168-resume/168/168-b-20261102-v1.full-prompt.txt",
+  "fullGenerationPromptEnglishHash": "582277ed176d00bc94c348875e59b76d842f1f5a68e525170d43a5fe74337d4b",
+  "references": [
+    "references/30.jpg",
+    "references/131.jpg"
+  ],
+  "outputPath": "book-review/dist/art/168-b-20261102-v1.png",
+  "imageHash": "50c2a7262e1bec08be2e74258e26875b86e76e3496dbb2549cd11fd271c3f120",
+  "sha256": "50c2a7262e1bec08be2e74258e26875b86e76e3496dbb2549cd11fd271c3f120",
+  "width": 1254,
+  "height": 1254,
+  "actualExecutedPromptPath": "review-data/wave-163-168-resume/168/168-b-20261102-v1.full-prompt.txt",
+  "tool": "Built-in image_gen",
+  "sourceOutputFileName": "exec-1dec69a6-6b3f-422b-98c7-25ee9e8342e8.png",
+  "styleReferenceFiles": [
+    {
+      "path": "review-data/wave-163-168-resume/references/30.jpg",
+      "sha256": "a9339e9c4db1bd2447bc9fb564d76d21a2f0b531c7947ac61064bdbbc048c288",
+      "originalPath": "Images/30.jpg"
+    },
+    {
+      "path": "review-data/wave-163-168-resume/references/131.jpg",
+      "sha256": "2d41fc7f2bd28e24725fd78830ff251e98a4e92cc1b2de422f0edc8bccca3393",
+      "originalPath": "Images/131.jpg"
+    }
+  ],
+  "qa": {
+    "id": "168-b-20261102-v1",
+    "imageHash": "50c2a7262e1bec08be2e74258e26875b86e76e3496dbb2549cd11fd271c3f120",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-12-25T07:02:41.304980+00:00",
+    "observationsFa": "کاسهٔ کج اول، ادامهٔ تمرین و سه ظرف خوب در پایان، حفظ نمونهٔ اول را نشان می‌دهند. دست‌های شکل‌دادن طبیعی و دست‌های باز آخر چهاررقمی‌اند؛ بدن پشت میز خنثی است.",
+    "ownerApprovalRequired": true
+  },
+  "rootVisualReview": {
+    "id": "168-b-20261102-v1",
+    "imageHash": "50c2a7262e1bec08be2e74258e26875b86e76e3496dbb2549cd11fd271c3f120",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-12-25T07:02:41.304980+00:00",
+    "observationsFa": "کاسهٔ کج اول، ادامهٔ تمرین و سه ظرف خوب در پایان، حفظ نمونهٔ اول را نشان می‌دهند. دست‌های شکل‌دادن طبیعی و دست‌های باز آخر چهاررقمی‌اند؛ بدن پشت میز خنثی است.",
+    "ownerApprovalRequired": true
+  }
+}

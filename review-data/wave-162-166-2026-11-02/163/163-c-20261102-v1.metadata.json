@@ -1,0 +1,42 @@
+{
+  "id": "163-c-20261102-v1",
+  "sentenceId": 163,
+  "version": 1,
+  "titleFa": "نیمکتِ بی‌تماشاچی",
+  "summaryFa": "نگرانی از دیده‌شدن با دیدنِ فکرهای روزمرهٔ دیگران کوچک می‌شود.",
+  "storyFa": "آدمک بنفش روی نیمکت با دفتر طراحی نشسته و احساس می‌کند همه نقاشی‌اش را قضاوت می‌کنند؛ رهگذران به نیازهای خود فکر می‌کنند.",
+  "meaningFa": "ترس از قضاوت نباید ما را از یک کار سادهٔ دلخواه باز دارد؛ ذهن دیگران اغلب جای دیگری است.",
+  "fullGenerationPromptEnglish": "Use case: illustration-story. One finished SQUARE watercolor narrative illustration for an adult Persian advice book, understood quickly by a twelve-year-old. Study the attached ORIGINAL BOOK REFERENCES, not our previous generated candidates. Image1 (30) is the PRIMARY PAINT TECHNIQUE reference; Image2 (131) is the adult character/eye reference. Copy their actual hand-painted language: medium broad translucent colored washes within the heads, torsos AND limbs, uneven natural pigment overlap, a few soft pools at edges, visible luminous paper through paint. Controlled handmade outlines in a DARKER SHADE OF EACH LOCAL COLOR, not thick black ink. Light areas stay pale local color with only restrained organic paper highlights, no sloppy white scratches. Moderately saturated, warm harmonious colors. Soft painted background shapes, no crisp detailed gravel/leaves, glossy gradients, plastic, digital 3D, marker, colored pencil, uniform crystalline/mosaic grain or texture filter. Neither washed-out muddy beige nor neon. Match reference30's subtle layered shading and clean silhouettes; match131's simple dark oval eyes and tiny internal white glints, NEVER white sclera or giant anime eyes. Very faint diffuse cheek warmth, not stamped colored circles.\nAll figures are symbolic ADULTS with true CIRCULAR heads (equal height/width, no oval chin), no nose, ears, hair or neck; a small darker local-color crescent separates head from shoulders. Medium adult proportions, neither chubby/chibi nor stick-thin. Smooth neutral torsos/pelvis and medium arms; no musculature, bust, pinched waist, prominent hips or buttocks. A female figure may have just TWO fine upper-outer lashes on the SAME dark oval eyes, never changed eye structure. No clothing or shoes or gender accessories unless story explicitly requires an apron, none requested here. Full bodies/feet and all necessary objects inside generous clean white margins. Every fully visible open hand has exactly THREE fingers plus ONE thumb; natural grips may occlude digits. Coherent furniture/body overlap and correct gaze/contact. Keep same character color, head diameter and body scale across panels. Minimal inhabited setting with only story-serving details. Prefer softly irregular rectangular watercolor edges fading into white like references30/70, not a heavy ink border. If multiple panels: airy white gutters, top-to-bottom order for stacked panels, RIGHT-to-LEFT order for side-by-side. All in-art writing must be the specified short PERSIAN ONLY, naturally connected RTL. No English, numerals, watermark, labels or unrequested captions. Do not copy reference scenes, words, apron, moustache or extra characters. Depict the following particular story clearly, with gentle human wit, not merely a decorative illustration of the quotation.\n\nAdvice being illustrated (do NOT print this English): Ignore what others may be thinking of you because they aren’t thinking of you.\n\nPARTICULAR STORY:\nONE square park scene. VIOLET adult with ordinary sketchbook on lap sits on a wooden bench, nervously covering a little of own simple FLOWER sketch with one hand, thinking «حتماً دارن نقاشیمو قضاوت می‌کنن...» Two passersby and one other seated adult clearly attend their own lives: coral adult carries grocery bag and thinks of missing bread; turquoise adult looks toward bus stop (simple bus silhouette, no sign text) and thinks of a clock; green adult tends potted seedling and thinks of a watering can. Picture-only bubbles above each, none contains violet or drawing. No person faces or laughs at sketch. Violet begins lifting hand off sketch, soft small realizing smile. Soft greenery, paper margin, all adult bodies and feet complete. Do not imply public performance or an audience actually assigned to critique.\nKeep the visual cause/effect and the exact specified Persian clear; use only a few story-serving props. Make it look painted by the SAME illustrator as references30 and131, not a rendered imitation with a grain overlay.\nANATOMY PRIORITY FROM OWNER: Absolutely NO visible buttock/bottom bulge, hip flare, breast shape, narrow waist or S-shaped feminine silhouette. Every adult, including figures with eyelashes, has the SAME straight-sided medium-width neutral torso and pelvis. Carry the side contour smoothly straight from ribs through hips to legs, no separate rear bump even when bending or sitting. Eyelashes alone indicate female identity; never gendered anatomy. This overrides any anatomical ambiguity in a reference.\n",
+  "fullGenerationPromptEnglishPath": "review-data/wave-162-166-2026-11-02/163/163-c-20261102-v1.full-prompt.txt",
+  "fullGenerationPromptEnglishHash": "a7898942919bd58f0542bcc895825392b4126f1fd0ff4bf685deceee744e1a5f",
+  "references": [
+    "references/30.jpg",
+    "references/131.jpg"
+  ],
+  "preflight": {
+    "coreMeaningChecked": true,
+    "selfContainedVisualStory": true,
+    "unrequestedMedicalPromise": false,
+    "readabilityTarget": "12-year-old; short Persian support only"
+  },
+  "outputPath": "review-data/wave-162-166-2026-11-02/163/163-c-20261102-v1.png",
+  "imageHash": "eb46056d8e5b59a5a0b32f149c5fbe9df4cd7b2625e67222c21dbd8a69f93788",
+  "sha256": "eb46056d8e5b59a5a0b32f149c5fbe9df4cd7b2625e67222c21dbd8a69f93788",
+  "width": 1254,
+  "height": 1254,
+  "actualExecutedPromptPath": "review-data/wave-162-166-2026-11-02/163/163-c-20261102-v1.full-prompt.txt",
+  "tool": "Built-in image_gen",
+  "sourceOutputFileName": "exec-5e954949-365d-4192-a59e-6e9f5f9e0e44.png",
+  "styleReferenceFiles": [
+    {
+      "path": "review-data/wave-162-166-2026-11-02/references/30.jpg",
+      "sha256": "a9339e9c4db1bd2447bc9fb564d76d21a2f0b531c7947ac61064bdbbc048c288",
+      "originalPath": "Images/30.jpg"
+    },
+    {
+      "path": "review-data/wave-162-166-2026-11-02/references/131.jpg",
+      "sha256": "2d41fc7f2bd28e24725fd78830ff251e98a4e92cc1b2de422f0edc8bccca3393",
+      "originalPath": "Images/131.jpg"
+    }
+  ]
+}

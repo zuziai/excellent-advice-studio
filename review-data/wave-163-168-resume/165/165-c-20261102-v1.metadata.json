@@ -1,0 +1,61 @@
+{
+  "id": "165-c-20261102-v1",
+  "sentenceId": 165,
+  "version": 1,
+  "titleFa": "بارِ تیغ‌دارِ خودم",
+  "summaryFa": "آدمک از فاصله‌گرفتن دیگران شاکی است، اما از تیغ‌های باری که خودش حمل می‌کند خبر ندارد.",
+  "storyFa": "آدمک نارنجی گلدان کاکتوس را در کوله حمل می‌کند و از کناررفتن دیگران ناراحت است. وقتی کوله را کنار ویترین روی زمین می‌گذارد، متوجه کاکتوس بیرون‌زده و سهم بار خودش می‌شود.",
+  "meaningFa": "پیش از نسبت‌دادن همهٔ واکنش‌های بد به دیگران، تأثیر رفتار و بارِ خودمان را ببینیم.",
+  "fullGenerationPromptEnglish": "Use case: illustration-story. One finished SQUARE watercolor narrative illustration for an adult Persian advice book, understood quickly by a twelve-year-old. Study the attached ORIGINAL BOOK REFERENCES, not our previous generated candidates. Image1 (30) is the PRIMARY PAINT TECHNIQUE reference; Image2 (131) is the adult character/eye reference. Copy their actual hand-painted language: medium broad translucent colored washes within the heads, torsos AND limbs, uneven natural pigment overlap, a few soft pools at edges, visible luminous paper through paint. Controlled handmade outlines in a DARKER SHADE OF EACH LOCAL COLOR, not thick black ink. Light areas stay pale local color with only restrained organic paper highlights, no sloppy white scratches. Moderately saturated, warm harmonious colors. Soft painted background shapes, no crisp detailed gravel/leaves, glossy gradients, plastic, digital 3D, marker, colored pencil, uniform crystalline/mosaic grain or texture filter. Neither washed-out muddy beige nor neon. Match reference30's subtle layered shading and clean silhouettes; match131's simple dark oval eyes and tiny internal white glints, NEVER white sclera or giant anime eyes. Very faint diffuse cheek warmth, not stamped colored circles.\nAll figures are symbolic ADULTS with true CIRCULAR heads (equal height/width, no oval chin), no nose, ears, hair or neck; a small darker local-color crescent separates head from shoulders. Medium adult proportions, neither chubby/chibi nor stick-thin. Smooth neutral torsos/pelvis and medium arms; no musculature, bust, pinched waist, prominent hips or buttocks. A female figure may have just TWO fine upper-outer lashes on the SAME dark oval eyes, never changed eye structure. No clothing or shoes or gender accessories unless story explicitly requires an apron, none requested here. Full bodies/feet and all necessary objects inside generous clean white margins. Every fully visible open hand has exactly THREE fingers plus ONE thumb; natural grips may occlude digits. Coherent furniture/body overlap and correct gaze/contact. Keep same character color, head diameter and body scale across panels. Minimal inhabited setting with only story-serving details. Prefer softly irregular rectangular watercolor edges fading into white like references30/70, not a heavy ink border. If multiple panels: airy white gutters, top-to-bottom order for stacked panels, RIGHT-to-LEFT order for side-by-side. All in-art writing must be the specified short PERSIAN ONLY, naturally connected RTL. No English, numerals, watermark, labels or unrequested captions. Do not copy reference scenes, words, apron, moustache or extra characters. Depict the following particular story clearly, with gentle human wit, not merely a decorative illustration of the quotation.\n\nAdvice being illustrated (do NOT print this English): If you meet a jerk, ignore them. If you meet jerks everywhere every day, look deeper into yourself.\n\nPARTICULAR STORY:\nTWO stacked scenes, gentle literal visual joke for self-reflection. ORANGE adult wears ONLY a simple backpack carrying ONE little potted cactus that protrudes backward to the side, rounded short harmless spines, no weapons. TOP: orange passes a narrow ordinary garden path and BLUE/GREEN adults politely lean aside to AVOID brushing cactus; no one injured. Orange thinks «چرا همه ازم فاصله می‌گیرن؟» Orange cannot yet see own backpack, gazes at others. BOTTOM: orange pauses beside a shop window used as a MIRROR; same cactus/backpack clearly reflected behind body. Orange looks back over shoulder and realizes, embarrassed warm smile, thought «بار خودم رو ندیدم!» Sets backpack carefully on ground beside feet, both hands coherent, no cactus pierces anyone or body. No separate mirror person, same geometry. Show own contribution to recurring friction kindly, not that all bad treatment is deserved.\nKeep the visual cause/effect and the exact specified Persian clear; use only a few story-serving props. Make it look painted by the SAME illustrator as references30 and131, not a rendered imitation with a grain overlay.\nANATOMY PRIORITY FROM OWNER: Absolutely NO visible buttock/bottom bulge, hip flare, breast shape, narrow waist or S-shaped feminine silhouette. Every adult, including figures with eyelashes, has the SAME straight-sided medium-width neutral torso and pelvis. Carry the side contour smoothly straight from ribs through hips to legs, no separate rear bump even when bending or sitting. Eyelashes alone indicate female identity; never gendered anatomy. This overrides any anatomical ambiguity in a reference.\n\nCRITICAL SILHOUETTE CONTROL: All figures have straight neutral torso/pelvis, no bottom/buttock bulge, hip flare, waist indent or breast. Prefer STANDING FRONT or mild FRONT three-quarter view. If sitting is essential, use FRONT view with pelvis naturally hidden by a table, and legs visible below; NEVER a side/rear seated view outlining buttocks. No kneeling or squatting. Same body for figures with or without fine eyelashes. True circular heads, small dark oval eyes/internal glints, NO white sclera. Moderate adult limbs. Exactly 3 fingers and 1 thumb on fully visible hands.\n\nFINAL COMPOSITION OVERRIDE: the lower shop window is ordinary translucent glass with highlights and NO reflection of person/backpack. Orange recognizes the actual cactus while setting its backpack down on floor. No mirror or impossible earlier-pose reflection. All other details as above.",
+  "fullGenerationPromptEnglishPath": "review-data/wave-163-168-resume/165/165-c-20261102-v1.full-prompt.txt",
+  "fullGenerationPromptEnglishHash": "26d92c172555ba9ce2b13ad0250ac631d92d34ec193bc0bd2689ae86ad94b4f2",
+  "references": [
+    "references/30.jpg",
+    "references/131.jpg"
+  ],
+  "preflight": {
+    "coreMeaningChecked": true,
+    "selfContainedVisualStory": true,
+    "unrequestedMedicalPromise": false,
+    "readabilityTarget": "12-year-old; short Persian support only"
+  },
+  "outputPath": "book-review/dist/art/165-c-20261102-v1.png",
+  "imageHash": "9defb6c39d3707aff0f334107faa2aaea26ca64c703436b15871710620e16e7c",
+  "sha256": "9defb6c39d3707aff0f334107faa2aaea26ca64c703436b15871710620e16e7c",
+  "width": 1254,
+  "height": 1254,
+  "actualExecutedPromptPath": "review-data/wave-163-168-resume/165/165-c-20261102-v1.full-prompt.txt",
+  "tool": "Built-in image_gen",
+  "sourceOutputFileName": "exec-85188a50-710f-4bd3-aef9-8e93201b4ecf.png",
+  "styleReferenceFiles": [
+    {
+      "path": "review-data/wave-163-168-resume/references/30.jpg",
+      "sha256": "a9339e9c4db1bd2447bc9fb564d76d21a2f0b531c7947ac61064bdbbc048c288",
+      "originalPath": "Images/30.jpg"
+    },
+    {
+      "path": "review-data/wave-163-168-resume/references/131.jpg",
+      "sha256": "2d41fc7f2bd28e24725fd78830ff251e98a4e92cc1b2de422f0edc8bccca3393",
+      "originalPath": "Images/131.jpg"
+    }
+  ],
+  "fullGenerationPromptRole": "Complete consolidated specification; actual generation and edit separately saved.",
+  "qa": {
+    "id": "165-c-20261102-v1",
+    "imageHash": "9defb6c39d3707aff0f334107faa2aaea26ca64c703436b15871710620e16e7c",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-12-25T06:52:56.823046+00:00",
+    "observationsFa": "پس‌کشیدن از کاکتوس و متوجه‌شدن بار خود در پایین روشن‌اند؛ بازتاب ناسازگار حذف شد و شیشه ساده است. دست‌های گرفتن کوله طبیعی پوشیده و بدن‌ها خنثی‌اند.",
+    "ownerApprovalRequired": true
+  },
+  "rootVisualReview": {
+    "id": "165-c-20261102-v1",
+    "imageHash": "9defb6c39d3707aff0f334107faa2aaea26ca64c703436b15871710620e16e7c",
+    "status": "passed",
+    "visualInspectionPerformed": true,
+    "reviewedAt": "2026-12-25T06:52:56.823046+00:00",
+    "observationsFa": "پس‌کشیدن از کاکتوس و متوجه‌شدن بار خود در پایین روشن‌اند؛ بازتاب ناسازگار حذف شد و شیشه ساده است. دست‌های گرفتن کوله طبیعی پوشیده و بدن‌ها خنثی‌اند.",
+    "ownerApprovalRequired": true
+  }
+}
